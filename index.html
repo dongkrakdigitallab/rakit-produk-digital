@@ -47,7 +47,6 @@
       flex: 1;
     }
 
-    /* Masthead Eksklusif */
     .masthead {
       background: linear-gradient(135deg, var(--forest-deep) 0%, var(--forest-mid) 100%);
       color: #FFFFFF;
@@ -109,7 +108,6 @@
       font-size: 12.5px;
     }
 
-    /* Navigasi Meja Kerja */
     .workspace-nav {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -141,7 +139,6 @@
       box-shadow: 0 4px 12px rgba(21, 54, 40, 0.2);
     }
 
-    /* Kartu Utama */
     .panel {
       background: var(--surface);
       border: 1px solid var(--line-subtle);
@@ -205,7 +202,6 @@
       resize: vertical;
     }
 
-    /* Preset Skenario Nyata (Termasuk Lapangan / Ojol / Pekerja) */
     .preset-row {
       display: flex;
       flex-wrap: wrap;
@@ -228,7 +224,6 @@
       background: #D6E7DC;
     }
 
-    /* Valuasi & Konsep Produk */
     .metrics-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -302,7 +297,6 @@
       color: var(--ink-sub);
     }
 
-    /* Tombol */
     .btn {
       display: inline-flex;
       align-items: center;
@@ -365,7 +359,6 @@
       margin-top: 12px;
     }
 
-    /* Prompt Box */
     .prompt-item {
       background: var(--surface-warm);
       border: 1px solid var(--line-subtle);
@@ -397,7 +390,6 @@
       white-space: pre-line;
     }
 
-    /* Rak 4 Produk Lynk.id */
     .catalog-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -439,7 +431,6 @@
       color: var(--ink-sub);
     }
 
-    /* Panduan Pakai */
     .manual-box {
       background: var(--sage-soft);
       border: 1px solid var(--sage-border);
@@ -520,12 +511,11 @@
 <body>
 
   <div class="wrap">
-    <!-- HEADER -->
     <header class="masthead">
       <div class="edition-tag">WORKBENCH ASET HIDUP • EKSKLUSIF & PRAKTIS</div>
       <h1>Ubah Pengalaman Nyata Jadi Produk Digital Bernilai Jual</h1>
       <p>
-        Dirancang bukan untuk teori yang rumit, melainkan untuk siapa saja yang punya pengalaman nyata di lapangan—mulai dari pengemudi ojol, pekerja harian, pengurus keluarga, hingga kreator—agar bisa merakit 1 aset digital yang layak dijual.
+        Dirancang untuk siapa saja yang punya pengalaman nyata di lapangan—mulai dari pengemudi ojol, pekerja harian, pengurus keluarga, hingga pemula—agar bisa merakit aset digital yang relevan dan layak dijual.
       </p>
       <div class="value-strip">
         <div class="value-chip">
@@ -537,20 +527,18 @@
           Susun draf produk, harga awal, dan kalimat jualan.
         </div>
         <div class="value-chip">
-          <strong>03. Rak Produk Pilihan</strong>
-          Akses langsung 4 produk acuan @dongkrakdigital.
+          <strong>03. E-Book Relate</strong>
+          Akses 4 e-book utama sesuai jalur kebutuhanmu.
         </div>
       </div>
     </header>
 
-    <!-- NAVIGASI 3 MEJA KERJA -->
     <nav class="workspace-nav" aria-label="Menu Studio">
       <button id="tab-1" class="nav-tab active" onclick="switchTab(1)">1. Ekstrak Aset Hidup</button>
       <button id="tab-2" class="nav-tab" onclick="switchTab(2)">2. Cetak Biru & Prompt</button>
-      <button id="tab-3" class="nav-tab" onclick="switchTab(3)">3. Akses 4 Produk Pilihan</button>
+      <button id="tab-3" class="nav-tab" onclick="switchTab(3)">3. 4 E-Book Relate</button>
     </nav>
 
-    <!-- MEJA 1: EKSTRAKSI ASET HIDUP -->
     <section id="panel-1" class="panel">
       <h2 class="panel-title">Meja 1: Ekstraksi Pengalaman Menjadi 3 Sudut Produk</h2>
       <p class="panel-desc">
@@ -558,20 +546,20 @@
       </p>
 
       <div class="preset-row">
-        <button type="button" class="preset-pill" onclick="applyPreset('ojol')">🛵 Contoh: Tukang Ojol / Lapangan</button>
-        <button type="button" class="preset-pill" onclick="applyPreset('keluarga')">🏠 Contoh: Atur Gaji & Cicilan Keluarga</button>
-        <button type="button" class="preset-pill" onclick="applyPreset('kerja')">💼 Contoh: Catatan Kerja & Administrasi</button>
+        <button type="button" class="preset-pill" onclick="applyPreset('perahu')">🧭 Pengalaman & Masa Depan</button>
+        <button type="button" class="preset-pill" onclick="applyPreset('hp')">📱 Kerja & Cuan Pakai HP</button>
+        <button type="button" class="preset-pill" onclick="applyPreset('masalah')">🔍 Gali Masalah & Pola Nyata</button>
       </div>
 
       <div class="form-grid">
         <div class="full-span">
           <label class="lbl" for="expStory">Pengalaman Nyata / Situasi yang Sering Kamu Hadapi</label>
-          <textarea id="expStory" class="ta" placeholder="Contoh: Jadi ojol tiap hari tahu titik ramai orderan, cara hitung modal bensin & makan, serta cara jaga stamina biar nggak tekor di akhir minggu..."></textarea>
+          <textarea id="expStory" class="ta" placeholder="Contoh: Pengalaman mengatur ritme narik/kerja harian, menjaga pengeluaran tidak bocor, dan menyusun catatan langkah demi langkah..."></textarea>
         </div>
 
         <div>
           <label class="lbl" for="targetGroup">Pembeli yang Paling Cocok Membeli</label>
-          <input id="targetGroup" type="text" class="inp" placeholder="Contoh: Mitra ojol baru / pekerja harian / pasutri muda" />
+          <input id="targetGroup" type="text" class="inp" placeholder="Contoh: Pekerja lapangan, pengguna HP harian, pemula" />
         </div>
 
         <div>
@@ -607,7 +595,6 @@
       <div id="anglesContainer" class="angle-cards"></div>
     </section>
 
-    <!-- MEJA 2: CETAK BIRU & PROMPT -->
     <section id="panel-2" class="panel hidden">
       <h2 class="panel-title">Meja 2: Cetak Biru Produk Siap Jual & Prompt AI</h2>
       <p class="panel-desc">
@@ -643,7 +630,7 @@
 
       <div class="two-col">
         <button class="btn btn-forest" onclick="copyBlueprint()">📋 Salin Cetak Biru Lengkap</button>
-        <button class="btn btn-soft" onclick="switchTab(3)">Lanjut ke 4 Produk Pilihan →</button>
+        <button class="btn btn-soft" onclick="switchTab(3)">Lanjut ke 4 E-Book Relate →</button>
       </div>
 
       <hr style="border:none; border-top:1px solid var(--line-subtle); margin:22px 0;" />
@@ -655,66 +642,65 @@
       <div id="promptsList"></div>
     </section>
 
-    <!-- MEJA 3: 4 LINK PRODUK LYNK.ID -->
     <section id="panel-3" class="panel hidden">
-      <h2 class="panel-title">Meja 3: Akses 4 Produk Pilihan @dongkrakdigital</h2>
+      <h2 class="panel-title">Meja 3: 4 E-Book Paling Relate untuk Dipelajari & Dikaitkan</h2>
       <p class="panel-desc">
-        Gunakan tautan produk berikut sebagai referensi format, panduan pendukung, atau langkah lanjutan sesuai kebutuhanmu.
+        Keempat e-book ini paling dekat dengan perjalanan merakit aset dari pengalaman, eksekusi lewat HP, menggali masalah, dan membaca peluang.
       </p>
 
       <div class="catalog-grid">
         <div class="product-slot">
           <div>
-            <span class="slot-code">PRODUK PILIHAN #1</span>
-            <h4>Panduan & Paket Aset #1</h4>
-            <p>Akses langsung halaman produk pertama di Lynk.id untuk melihat detail dan mempercepat eksekusi.</p>
+            <span class="slot-code">01 • PENGALAMAN & MASA DEPAN</span>
+            <h4>Merakit Perahu Sendiri: Langkah Bertahap Menyiapkan Masa Depan dari Pengalaman</h4>
+            <p>Relate untuk menyusun pegangan bertahap dari pengalaman hidup dan kerja nyata tanpa bergantung pada satu kondisi saja.</p>
           </div>
           <a href="http://lynk.id/dongkrakdigital/og244dro5w3v" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
-            Buka Produk #1 →
+            Buka E-Book #1 →
           </a>
         </div>
 
         <div class="product-slot">
           <div>
-            <span class="slot-code">PRODUK PILIHAN #2</span>
-            <h4>Panduan & Paket Aset #2</h4>
-            <p>Akses halaman produk kedua di Lynk.id sebagai pelengkap strategi, hook, atau sistem kerja.</p>
+            <span class="slot-code">02 • EKSEKUSI PRAKTIS DI HP</span>
+            <h4>Makin Cuan Modal HP Kentang</h4>
+            <p>Relate untuk mulai bergerak dan merakit aset secara praktis memakai perangkat HP yang ada tanpa menunggu alat mahal.</p>
           </div>
           <a href="http://lynk.id/dongkrakdigital/qx3j8vp1rpxq" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
-            Buka Produk #2 →
+            Buka E-Book #2 →
           </a>
         </div>
 
         <div class="product-slot">
           <div>
-            <span class="slot-code">PRODUK PILIHAN #3</span>
-            <h4>Panduan & Paket Aset #3</h4>
-            <p>Akses halaman produk ketiga di Lynk.id untuk memperkaya format dan struktur produkmu.</p>
+            <span class="slot-code">03 • AKAR MASALAH NYATA</span>
+            <h4>Cintai Masalahmu, Bukan Solusinya</h4>
+            <p>Relate untuk memahami masalah yang benar-benar dialami orang agar produk yang dirakit tepat sasaran dan tidak sekadar ikut-ikutan.</p>
           </div>
           <a href="http://lynk.id/dongkrakdigital/kk1p7xe80m8v" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
-            Buka Produk #3 →
+            Buka E-Book #3 →
           </a>
         </div>
 
         <div class="product-slot">
           <div>
-            <span class="slot-code">PRODUK PILIHAN #4</span>
-            <h4>Panduan & Paket Aset #4</h4>
-            <p>Akses halaman produk keempat di Lynk.id sebagai referensi lanjutan untuk merakit aset digital.</p>
+            <span class="slot-code">04 • RISET & KEPEKAAN PELUANG</span>
+            <h4>Makin Kepo, Makin Cuan</h4>
+            <p>Relate untuk melatih kebiasaan mengamati pola, pertanyaan, dan kebutuhan sekitar menjadi bahan baku konten maupun produk.</p>
           </div>
           <a href="http://lynk.id/dongkrakdigital/wglmj18jlnvz" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
-            Buka Produk #4 →
+            Buka E-Book #4 →
           </a>
         </div>
       </div>
 
       <div class="manual-box">
-        <h4>📘 Panduan Penggunaan & Catatan Kustomisasi</h4>
+        <h4>📘 Panduan Penggunaan Singkat</h4>
         <ol>
-          <li><strong>Tanpa instalasi:</strong> Buka file <code>rakit-produk.html</code> langsung di browser HP atau laptop.</li>
-          <li><strong>Mulai dari cerita nyata:</strong> Di <em>Meja 1</em>, tulis pengalaman atau masalah harian yang paling kamu kuasai, lalu pilih salah satu dari 3 sudut produk yang dihasilkan.</li>
-          <li><strong>Edit & salin hasil:</strong> Di <em>Meja 2</em>, sesuaikan judul, harga, kerangka isi, kalimat penawaran, dan salin prompt ke AI pilihanmu.</li>
-          <li><strong>Penyimpanan & kustomisasi:</strong> Draf tersimpan otomatis di browser perangkat ini. Jika ingin mengubah tautan produk di <em>Meja 3</em>, buka file HTML ini di editor teks lalu ganti nilai <code>href="..."</code> sesuai tautan yang diinginkan.</li>
+          <li><strong>Buka di browser HP atau laptop:</strong> File ini berjalan langsung tanpa perlu instalasi aplikasi tambahan.</li>
+          <li><strong>Rakit dari cerita nyata:</strong> Di <em>Meja 1</em>, tulis pengalaman atau masalah harianmu, pilih 1 dari 3 sudut produk, lalu olah di <em>Meja 2</em>.</li>
+          <li><strong>Kaitkan e-book yang paling nyambung:</strong> Di <em>Meja 3</em>, pilih e-book yang paling sesuai dengan topik atau tahap pembaca yang sedang kamu tuju.</li>
+          <li><strong>Tersimpan otomatis:</strong> Draf di browser tersimpan otomatis di perangkat ini.</li>
         </ol>
       </div>
     </section>
@@ -727,11 +713,11 @@
   <div id="toast" class="toast">Tersalin ke clipboard!</div>
 
   <script>
-    const STATE_KEY = "dongkrakdigital_studio_aset_v1";
+    const STATE_KEY = "dongkrakdigital_studio_aset_relate_v1";
 
     let state = {
-      story: "Pengalaman mengatur ritme kerja harian, menekan pengeluaran yang bocor, dan menyusun catatan langkah demi langkah agar tidak kehabisan tenaga sebelum hasil terlihat.",
-      buyer: "Pekerja lapangan, pengemudi ojol, pengurus rumah tangga, atau pemula yang ingin mulai merakit penghasilan tambahan",
+      story: "Pengalaman mengatur ritme kerja harian, menekan pengeluaran yang bocor, dan menyusun langkah kecil bertahap dari pengalaman nyata di lapangan.",
+      buyer: "Pekerja lapangan, pengemudi ojol, pengguna HP harian, atau pemula yang ingin mulai dari pengalaman sendiri",
       minutes: "35",
       selectedAngleIndex: 0,
       angles: [],
@@ -769,17 +755,17 @@
     }
 
     function applyPreset(type) {
-      if (type === "ojol") {
-        state.story = "Pengalaman di jalan sebagai mitra ojol: tahu cara mengatur jam narik agar tidak kelelahan, menghitung modal bensin & makan harian, serta menyisihkan setoran/tabungan kecil saat orderan fluktuatif.";
-        state.buyer = "Mitra ojol baru / pekerja harian di jalan yang ingin ritme kerjanya lebih aman dan terukur";
-        state.minutes = "20";
-      } else if (type === "keluarga") {
-        state.story = "Pengalaman mengatur belanja rumah tangga, cicilan, dan sisa pemasukan bulanan agar tidak gali lubang tutup lubang dan tetap tenang menghadapi kebutuhan mendadak.";
-        state.buyer = "Pasutri / orang tua yang ingin menata arus uang harian dan cicilan agar lebih lega";
+      if (type === "perahu") {
+        state.story = "Pengalaman membangun pegangan langkah demi langkah dari perjalanan kerja dan kehidupan sehari-hari agar tidak bergantung pada satu kondisi saja.";
+        state.buyer = "Pekerja, mantan karyawan, kepala keluarga, atau siapa saja yang ingin menyiapkan langkah masa depan dari pengalaman";
         state.minutes = "35";
+      } else if (type === "hp") {
+        state.story = "Pengalaman merapikan catatan, ide, dan langkah kerja harian langsung dari HP seadanya tanpa menunggu alat mahal atau waktu luang panjang.";
+        state.buyer = "Pemula, pekerja lapangan/ojol, atau siapa saja yang mengandalkan HP untuk mulai bergerak";
+        state.minutes = "20";
       } else {
-        state.story = "Pengalaman merapikan catatan kerja, administrasi, dan alur tugas berulang menjadi checklist sederhana yang mudah diikuti orang lain tanpa pusing.";
-        state.buyer = "Karyawan, admin, atau pemula yang butuh sistem kerja rapi dan praktis";
+        state.story = "Pengalaman mengamati keluhan, pertanyaan berulang, dan masalah nyata di sekitar lalu menyusunnya menjadi panduan langkah praktis yang mudah dipahami.";
+        state.buyer = "Kreator, pemula produk digital, atau orang yang ingin memetakan masalah nyata sebelum membuat solusi";
         state.minutes = "60";
       }
       syncInputsFromState();
@@ -812,35 +798,35 @@
         {
           tag: "SUDUT 1 • PANDUAN SAKU PRAKTIS",
           title: `Panduan Saku: Menata Langkah Nyata dari "${shortStory}"`,
-          desc: "Berisi alur cerita jujur, langkah urutan kerja, dan jebakan yang wajib dihindari pembeli.",
+          desc: "Berisi alur cerita jujur, urutan langkah kerja, dan hal-hal yang perlu dihindari sejak awal.",
           price: "Rp29.000",
           outline:
-            "1. Titik balik & kondisi nyata di lapangan\n" +
-            "2. Kesalahan umum yang bikin tenaga/uang cepat habis\n" +
+            "1. Kondisi nyata & titik balik yang sering dialami\n" +
+            "2. Kesalahan umum yang bikin langkah sering berhenti\n" +
             "3. Urutan langkah harian yang paling masuk akal dijalankan\n" +
             "4. Checklist evaluasi minggu pertama"
         },
         {
           tag: "SUDUT 2 • TEMPLATE & CHECKLIST SIAP ISI",
           title: `Template & Checklist Harian untuk ${state.buyer}`,
-          desc: "Fokus pada alat pencatatan/pemantau siap pakai agar pembeli tinggal mengisi dan mengeksekusi.",
+          desc: "Fokus pada lembar catatan atau pemantau sederhana agar pembeli tinggal mengisi dan mengeksekusi.",
           price: "Rp39.000",
           outline:
-            "1. Lembar cek kondisi & batas harian\n" +
-            "2. Tabel catatan pemasukan, pengeluaran & target kecil\n" +
-            "3. Panduan pengisian 5 menit per hari\n" +
+            "1. Lembar cek kondisi & batas waktu/tenaga harian\n" +
+            "2. Tabel catatan langkah, pengeluaran/target & progres\n" +
+            "3. Panduan pengisian singkat per hari\n" +
             "4. Contoh pengisian nyata sebagai acuan"
         },
         {
           tag: "SUDUT 3 • PAKET EKSEKUSI CEPAT",
           title: `Paket Ringkas: Strategi & Catatan Siap Pakai (${state.minutes} Menit/Hari)`,
-          desc: "Menggabungkan panduan ringkas + skrip/catatan siap pakai untuk hasil yang lebih terasa.",
+          desc: "Menggabungkan panduan ringkas + catatan siap pakai untuk eksekusi bertahap yang terukur.",
           price: "Rp59.000",
           outline:
-            "1. Peta jalan cepat tanpa buang waktu di teori panjang\n" +
-            "2. Kumpulan poin praktik & contoh kalimat/catatan siap pakai\n" +
-            "3. Cara menjaga konsistensi saat kondisi sedang padat\n" +
-            "4. Rencana naik level setelah produk/langkah pertama jalan"
+            "1. Peta jalan cepat tanpa teori bertele-tele\n" +
+            "2. Kumpulan poin praktik & contoh catatan siap pakai\n" +
+            "3. Cara menjaga ritme saat kondisi sedang padat\n" +
+            "4. Rencana langkah lanjutan setelah draf pertama selesai"
         }
       ];
 
@@ -882,8 +868,8 @@
         price: chosen.price,
         outline: chosen.outline,
         offer:
-          `Aku merangkum pengalaman nyata (${state.story}) menjadi "${chosen.title}" khusus untuk ${state.buyer}. ` +
-          `Harga awalnya ${chosen.price}—dibuat supaya praktis, jelas, dan langsung bisa dipakai. Kalau kamu mau mulai langkah pertamamu hari ini, cek detailnya di sini.`
+          `Aku menyusun pengalaman nyata (${state.story}) menjadi "${chosen.title}" khusus untuk ${state.buyer}. ` +
+          `Harga awalnya ${chosen.price}—dibuat supaya jelas, membumi, dan langsung bisa dipakai. Kalau kamu mau mulai langkah pertamamu hari ini, cek detailnya di sini.`
       };
 
       syncBlueprintInputs();
@@ -923,12 +909,12 @@
       const bp = state.blueprint;
       return [
         {
-          name: "Prompt 1 — Pertajam Isi Produk Agar Terasa Mahal & Praktis",
+          name: "Prompt 1 — Pertajam Isi Produk Agar Praktis & Terarah",
           text:
             `Bantu saya mengembangkan produk digital berjudul "${bp.title}" untuk target: ${bp.buyer}.\n` +
             `Pengalaman dasar saya: ${state.story}\n` +
             `Kerangka saat ini:\n${bp.outline}\n` +
-            `Kembangkan setiap bagian menjadi poin tindakan nyata yang mudah diikuti orang awam, tanpa mengarang pengalaman yang tidak pernah saya alami.`
+            `Kembangkan setiap bagian menjadi poin tindakan nyata yang mudah diikuti, tanpa mengarang pengalaman yang tidak pernah saya alami.`
         },
         {
           name: "Prompt 2 — Tulis Draf Bagian Pembuka dari Pengalaman Nyata",
@@ -937,9 +923,9 @@
             `Gunakan nada bicara yang jujur, membumi, empatik, dan mudah dibaca di layar HP.`
         },
         {
-          name: "Prompt 3 — Susun Bonus Pelengkap & Alasan Harga Layak Dibeli",
+          name: "Prompt 3 — Susun Bonus Pelengkap yang Mudah Dibuat",
           text:
-            `Untuk produk "${bp.title}" dengan rencana harga ${bp.price}, buatkan 2 bonus praktis kecil (seperti checklist atau lembar evaluasi) yang mudah saya buat sendiri agar pembeli merasakan nilai tambah nyata.`
+            `Untuk produk "${bp.title}" dengan rencana harga ${bp.price}, buatkan 2 bonus praktis kecil (seperti checklist atau lembar evaluasi) yang mudah saya buat sendiri agar pembeli mendapat nilai tambah nyata.`
         },
         {
           name: "Prompt 4 — Buat 3 Variasi Kalimat Jualan (WA, Bio & Konten)",
