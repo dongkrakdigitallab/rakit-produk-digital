@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Studio Aset Hidup — Rakit Produk Bernilai dari Pengalaman Nyata | @dongkrakdigital</title>
+  <title>Studio Aset Hidup v2.0 — Rakit Produk Bernilai dari Pengalaman Nyata | @dongkrakdigital</title>
   <style>
     :root {
       --bg-canvas: #F4F1E8;
@@ -41,7 +41,7 @@
 
     .wrap {
       width: 100%;
-      max-width: 820px;
+      max-width: 860px;
       margin: 0 auto;
       padding: 20px 16px 44px;
       flex: 1;
@@ -57,6 +57,25 @@
       border: 1px solid rgba(253, 230, 138, 0.22);
     }
 
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .brand-logo {
+      width: 42px;
+      height: 42px;
+      border-radius: 11px;
+      object-fit: cover;
+      background: #FFFFFF;
+      padding: 3px;
+      border: 1px solid rgba(253, 230, 138, 0.55);
+      flex-shrink: 0;
+    }
+
     .edition-tag {
       display: inline-flex;
       align-items: center;
@@ -70,7 +89,6 @@
       text-transform: uppercase;
       padding: 5px 12px;
       border-radius: 999px;
-      margin-bottom: 12px;
     }
 
     .masthead h1 {
@@ -83,7 +101,7 @@
     .masthead p {
       font-size: 14.3px;
       color: #E5F0EA;
-      max-width: 680px;
+      max-width: 720px;
       margin-bottom: 16px;
     }
 
@@ -124,8 +142,8 @@
       background: transparent;
       border: none;
       border-radius: 11px;
-      padding: 11px 10px;
-      font-size: 13px;
+      padding: 10px 8px;
+      font-size: 12.5px;
       font-weight: 700;
       color: var(--ink-sub);
       cursor: pointer;
@@ -198,7 +216,7 @@
     }
 
     .ta {
-      min-height: 88px;
+      min-height: 82px;
       resize: vertical;
     }
 
@@ -222,6 +240,31 @@
 
     .preset-pill:hover {
       background: #D6E7DC;
+    }
+
+    .check-criteria-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background: var(--surface-warm);
+      border: 1px solid var(--line-subtle);
+      border-radius: 14px;
+      padding: 12px;
+      margin-bottom: 14px;
+    }
+
+    .crit-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 12.8px;
+      color: var(--ink-main);
+      cursor: pointer;
+    }
+
+    .crit-item input {
+      margin-top: 3px;
+      accent-color: var(--forest-deep);
     }
 
     .metrics-grid {
@@ -297,6 +340,15 @@
       color: var(--ink-sub);
     }
 
+    .reason-note {
+      font-size: 12px;
+      background: #FFFFFF;
+      border: 1px solid var(--sage-border);
+      border-radius: 10px;
+      padding: 8px 10px;
+      color: var(--forest-deep);
+    }
+
     .btn {
       display: inline-flex;
       align-items: center;
@@ -359,6 +411,35 @@
       margin-top: 12px;
     }
 
+    .format-hint {
+      background: var(--gold-tint);
+      border: 1px solid var(--gold-border);
+      border-radius: 12px;
+      padding: 11px 13px;
+      font-size: 12.8px;
+      color: #5C4104;
+      margin-bottom: 14px;
+    }
+
+    .verdict-box {
+      background: var(--sage-soft);
+      border: 1.5px solid var(--sage-border);
+      border-radius: 16px;
+      padding: 16px;
+      margin: 14px 0;
+    }
+
+    .verdict-badge {
+      display: inline-block;
+      background: var(--forest-deep);
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 4px 11px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
     .prompt-item {
       background: var(--surface-warm);
       border: 1px solid var(--line-subtle);
@@ -388,6 +469,59 @@
       font-size: 12.6px;
       color: var(--ink-main);
       white-space: pre-line;
+    }
+
+    .roadmap-card {
+      background: var(--surface-warm);
+      border: 1px solid var(--line-subtle);
+      border-radius: 16px;
+      padding: 16px;
+      margin-top: 16px;
+    }
+
+    .roadmap-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+      font-weight: 800;
+      color: var(--forest-deep);
+      font-size: 14px;
+    }
+
+    .prog-track {
+      width: 100%;
+      height: 8px;
+      background: var(--sage-soft);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 12px;
+    }
+
+    .prog-bar {
+      height: 100%;
+      background: linear-gradient(90deg, var(--forest-mid), var(--gold-bright));
+      width: 0%;
+      transition: width 0.25s ease;
+    }
+
+    .task-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px 12px;
+      font-size: 12.5px;
+    }
+
+    .task-item {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      cursor: pointer;
+    }
+
+    .task-item input {
+      accent-color: var(--forest-deep);
     }
 
     .catalog-grid {
@@ -428,6 +562,35 @@
 
     .product-slot p {
       font-size: 12.8px;
+      color: var(--ink-sub);
+    }
+
+    .dash-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .dash-item {
+      background: var(--surface-warm);
+      border: 1px solid var(--line-subtle);
+      border-radius: 14px;
+      padding: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .dash-item h4 {
+      font-size: 14.5px;
+      color: var(--forest-deep);
+      margin-bottom: 4px;
+    }
+
+    .dash-item p {
+      font-size: 12.5px;
       color: var(--ink-sub);
     }
 
@@ -499,11 +662,16 @@
       .metrics-grid,
       .angle-cards,
       .catalog-grid,
-      .two-col {
+      .two-col,
+      .check-criteria-grid,
+      .task-list {
         grid-template-columns: 1fr;
       }
       .masthead h1 {
         font-size: 21px;
+      }
+      .dash-item {
+        flex-direction: column;
       }
     }
   </style>
@@ -512,82 +680,133 @@
 
   <div class="wrap">
     <header class="masthead">
-      <div class="edition-tag">WORKBENCH ASET HIDUP • EKSKLUSIF & PRAKTIS</div>
-      <h1>Ubah Pengalaman Nyata Jadi Produk Digital Bernilai Jual</h1>
+      <div class="brand-row">
+        <img src="logo-aset.jpg" alt="Logo Studio Aset Hidup" class="brand-logo" />
+        <span class="edition-tag">STUDIO ASET HIDUP • V2.0 • BAHASA SEDERHANA & PRAKTIS</span>
+      </div>
+      <h1>Rakit Produk dari Pengalaman Nyata, Bukan Tebak-Tebakan</h1>
       <p>
-        Dirancang untuk siapa saja yang punya pengalaman nyata di lapangan—mulai dari pengemudi ojol, pekerja harian, pengurus keluarga, hingga pemula—agar bisa merakit aset digital yang relevan dan layak dijual.
+        Mulai dari cerita kerja, masalah hidup, sampai hal kecil yang sering kamu bantu bereskan. Cek dulu apakah orang lain memang butuh, pilih bentuk produk yang paling pas, lalu rakit pelan-pelan di HP atau laptop.
       </p>
       <div class="value-strip">
         <div class="value-chip">
-          <strong>01. Ekstraksi Nyata</strong>
-          Gali masalah harian yang benar-benar kamu pahami.
+          <strong>01. Cek Bukti Dulu</strong>
+          Pastikan masalahnya nyata sebelum capek bikin produk.
         </div>
         <div class="value-chip">
-          <strong>02. Cetak Biru & Skrip</strong>
-          Susun draf produk, harga awal, dan kalimat jualan.
+          <strong>02. Bentuk Pas Kebutuhan</strong>
+          Bisa ebook, ceklis, tabel, kalkulator, atau alat kecil.
         </div>
         <div class="value-chip">
-          <strong>03. E-Book Relate</strong>
-          Akses 4 e-book utama sesuai jalur kebutuhanmu.
+          <strong>03. Aman Tersimpan</strong>
+          Bisa jalan offline dan di-backup kapan saja.
         </div>
       </div>
     </header>
 
-    <nav class="workspace-nav" aria-label="Menu Studio">
-      <button id="tab-1" class="nav-tab active" onclick="switchTab(1)">1. Ekstrak Aset Hidup</button>
-      <button id="tab-2" class="nav-tab" onclick="switchTab(2)">2. Cetak Biru & Prompt</button>
-      <button id="tab-3" class="nav-tab" onclick="switchTab(3)">3. 4 E-Book Relate</button>
+    <nav class="workspace-nav" aria-label="Menu Studio Aset Hidup">
+      <button id="tab-1" class="nav-tab active" onclick="switchTab(1)">1. Ekstrak Aset</button>
+      <button id="tab-2" class="nav-tab" onclick="switchTab(2)">2. Radar Bukti</button>
+      <button id="tab-3" class="nav-tab" onclick="switchTab(3)">3. Cetak Biru</button>
+      <button id="tab-4" class="nav-tab" onclick="switchTab(4)">4. Rakit Produk</button>
+      <button id="tab-5" class="nav-tab" onclick="switchTab(5)">5. Jualan & Konten</button>
+      <button id="tab-6" class="nav-tab" onclick="switchTab(6)">6. Dashboard & E-Book</button>
     </nav>
 
+    <!-- MEJA 1: EKSTRAKSI ASET HIDUP -->
     <section id="panel-1" class="panel">
-      <h2 class="panel-title">Meja 1: Ekstraksi Pengalaman Menjadi 3 Sudut Produk</h2>
+      <h2 class="panel-title">Meja 1: Ekstraksi Aset Hidup</h2>
       <p class="panel-desc">
-        Klik salah satu contoh cepat di bawah atau tulis langsung pengalamanmu sendiri, lalu klik <strong>Rakit 3 Sudut Produk</strong>.
+        Tulis apa yang pernah kamu lewati dan kuasai dengan bahasa sehari-hari. Nggak perlu bahasa rumit—yang penting jujur dan nyata.
       </p>
 
       <div class="preset-row">
-        <button type="button" class="preset-pill" onclick="applyPreset('perahu')">🧭 Pengalaman & Masa Depan</button>
+        <button type="button" class="preset-pill" onclick="applyPreset('perahu')">🧭 Pengalaman Kerja & Masa Depan</button>
         <button type="button" class="preset-pill" onclick="applyPreset('hp')">📱 Kerja & Cuan Pakai HP</button>
         <button type="button" class="preset-pill" onclick="applyPreset('masalah')">🔍 Gali Masalah & Pola Nyata</button>
       </div>
 
       <div class="form-grid">
-        <div class="full-span">
-          <label class="lbl" for="expStory">Pengalaman Nyata / Situasi yang Sering Kamu Hadapi</label>
-          <textarea id="expStory" class="ta" placeholder="Contoh: Pengalaman mengatur ritme narik/kerja harian, menjaga pengeluaran tidak bocor, dan menyusun catatan langkah demi langkah..."></textarea>
+        <div>
+          <label class="lbl" for="expWork">Pengalaman Kerja & Keterampilan</label>
+          <textarea id="expWork" class="ta" placeholder="Contoh: Pernah narik ojol, jaga toko, catat kas harian, atau urus administrasi."></textarea>
         </div>
 
         <div>
-          <label class="lbl" for="targetGroup">Pembeli yang Paling Cocok Membeli</label>
-          <input id="targetGroup" type="text" class="inp" placeholder="Contoh: Pekerja lapangan, pengguna HP harian, pemula" />
+          <label class="lbl" for="expLife">Pengalaman Hidup & Masalah yang Pernah Dihadapi</label>
+          <textarea id="expLife" class="ta" placeholder="Contoh: Pernah uang habis sebelum gajian, badan gampang drop, atau bingung bagi waktu."></textarea>
         </div>
 
         <div>
-          <label class="lbl" for="workMinutes">Waktu Luang Rakit per Hari (Menit)</label>
+          <label class="lbl" for="expSkill">Keahlian yang Bisa Kamu Ajarkan Pelan-Pelan</label>
+          <textarea id="expSkill" class="ta" placeholder="Contoh: Cara bikin catatan pengeluaran simpel, cara ngatur jam istirahat, atau cara nulis pesan."></textarea>
+        </div>
+
+        <div>
+          <label class="lbl" for="expFail">Pengalaman Gagal & Pelajarannya</label>
+          <textarea id="expFail" class="ta" placeholder="Contoh: Dulu pernah ikut-ikutan bikin banyak hal tapi nggak selesai karena terlalu banyak ide."></textarea>
+        </div>
+
+        <div>
+          <label class="lbl" for="expOthers">Masalah Orang Lain yang Pernah Kamu Bantu Bereskan</label>
+          <textarea id="expOthers" class="ta" placeholder="Contoh: Teman sering tanya cara rapikan catatan uang atau cara mulai dari HP kentang."></textarea>
+        </div>
+
+        <div>
+          <label class="lbl" for="expIdea">Potensi Ide Produk dari Jawabanmu</label>
+          <textarea id="expIdea" class="ta" placeholder="Contoh: Panduan kecil atau lembar catatan harian yang gampang dipakai orang senasib."></textarea>
+        </div>
+
+        <div>
+          <label class="lbl" for="targetGroup">Siapa yang Paling Cocok Pakai?</label>
+          <input id="targetGroup" type="text" class="inp" placeholder="Contoh: Pekerja lapangan, ojol, karyawan, ibu rumah tangga" />
+        </div>
+
+        <div>
+          <label class="lbl" for="workMinutes">Waktu Luang Rakit per Hari</label>
           <select id="workMinutes" class="sel">
-            <option value="20">20 menit / hari (sangat ringan)</option>
-            <option value="35" selected>35 menit / hari (bertahap konsisten)</option>
-            <option value="60">60 menit / hari (lebih terstruktur)</option>
+            <option value="20">20 menit / hari (sangat santai)</option>
+            <option value="35" selected>35 menit / hari (konsisten ringan)</option>
+            <option value="60">60 menit / hari (lebih teratur)</option>
             <option value="90">90 menit / hari (kebut draf)</option>
           </select>
         </div>
       </div>
 
+      <div class="check-criteria-grid">
+        <label class="crit-item">
+          <input type="checkbox" id="critMastery" checked />
+          <span>Pengalaman ini benar-benar saya kuasai (bukan cuma dengar).</span>
+        </label>
+        <label class="crit-item">
+          <input type="checkbox" id="critOthersHave" checked />
+          <span>Ada orang lain yang juga mengalami masalah serupa.</span>
+        </label>
+        <label class="crit-item">
+          <input type="checkbox" id="critCanHelp" checked />
+          <span>Pengalaman ini bisa membantu orang lain selangkah lebih rapi.</span>
+        </label>
+        <label class="crit-item">
+          <input type="checkbox" id="critDigitalFit" checked />
+          <span>Solusinya bisa dikemas jadi produk digital yang gampang dipakai.</span>
+        </label>
+      </div>
+
       <button class="btn btn-forest" onclick="generateAngles()">
-        Rakit 3 Sudut Produk Bernilai Jual →
+        Susun Maksimal 3 Kandidat Produk + Alasannya →
       </button>
 
       <div id="valuationWrap" class="metrics-grid hidden">
         <div class="metric-box">
-          <span class="m-label">Estimasi Waktu Draf</span>
+          <span class="m-label">Perkiraan Waktu Draf</span>
           <span id="estDaysVal" class="m-val">-</span>
         </div>
         <div class="metric-box">
-          <span class="m-label">Rekomendasi Harga Awal</span>
+          <span class="m-label">Perkiraan Harga Awal</span>
           <span id="estPriceVal" class="m-val">-</span>
         </div>
         <div class="metric-box">
-          <span class="m-label">Keunggulan Utama</span>
+          <span class="m-label">Kesiapan Kriteria</span>
           <span id="estEdgeVal" class="m-val">-</span>
         </div>
       </div>
@@ -595,57 +814,305 @@
       <div id="anglesContainer" class="angle-cards"></div>
     </section>
 
+    <!-- MEJA 2: RADAR VALIDASI PASAR (PRIORITAS AWAL) -->
     <section id="panel-2" class="panel hidden">
-      <h2 class="panel-title">Meja 2: Cetak Biru Produk Siap Jual & Prompt AI</h2>
+      <h2 class="panel-title">Meja 2: Radar Validasi Pasar (Cek Bukti Dulu)</h2>
       <p class="panel-desc">
-        Edit langsung bagian draf di bawah ini sesuai gaya bahasamu, lalu salin draf lengkap atau salin prompt khusus untuk mengembangkannya.
+        Jangan buru-buru bikin produk sebelum lihat bukti. Catat keluhan nyata, komentar, pertanyaan, atau obrolanmu dengan calon pembeli di sini.
       </p>
 
       <div class="form-grid">
         <div class="full-span">
-          <label class="lbl" for="bpTitle">Judul Produk Digital</label>
-          <input id="bpTitle" type="text" class="inp" />
+          <label class="lbl" for="valComplaint">Masalah Calon Pembeli (Apa yang Mereka Keluhkan?)</label>
+          <textarea id="valComplaint" class="ta" placeholder="Contoh: Pengin nabung/punya pegangan tambahan, tapi gaji habis duluan dan bingung mulai dari mana."></textarea>
+        </div>
+
+        <div class="full-span">
+          <label class="lbl" for="valProof">Bukti Masalah (Komentar, DM, Pertanyaan, atau Obrolan Nyata)</label>
+          <textarea id="valProof" class="ta" placeholder="Contoh: 6 orang di komentar/obrolan nanya cara mulai dari HP seadanya dan cara atur uang harian."></textarea>
         </div>
 
         <div>
-          <label class="lbl" for="bpBuyer">Target Pembeli Utama</label>
+          <label class="lbl" for="valFreq">Seberapa Sering Masalah Ini Muncul?</label>
+          <select id="valFreq" class="sel" onchange="evaluateRadar()">
+            <option value="jarang">Jarang (hanya sesekali)</option>
+            <option value="lumayan" selected>Lumayan sering (muncul tiap minggu)</option>
+            <option value="sering">Sangat sering (hampir tiap hari ketemu)</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="lbl" for="valCurrentSol">Cara Mereka Mengatasinya Sekarang</label>
+          <input id="valCurrentSol" type="text" class="inp" placeholder="Contoh: Catat seadanya di kertas/WA, ikut tips acak, atau ditunda" />
+        </div>
+
+        <div>
+          <label class="lbl" for="valInterest">Apakah Mereka Tertarik Mencoba Solusi?</label>
+          <select id="valInterest" class="sel" onchange="evaluateRadar()">
+            <option value="belum">Belum terlihat tertarik</option>
+            <option value="cukup" selected>Cukup tertarik / bertanya lanjut</option>
+            <option value="tinggi">Sangat tertarik & minta contoh/panduan</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="lbl" for="valWillingPay">Tanda Kesediaan Membayar</label>
+          <select id="valWillingPay" class="sel" onchange="evaluateRadar()">
+            <option value="belum">Belum ada tanda mau bayar</option>
+            <option value="sinyal" selected>Ada sinyal mau bayar asal jelas & murah</option>
+            <option value="jelas">Sudah tanya harga / siap beli</option>
+          </select>
+        </div>
+
+        <div class="full-span">
+          <label class="lbl" for="valNotes">Catatan Hasil Wawancara / Percakapan dengan Calon Pembeli</label>
+          <textarea id="valNotes" class="ta" placeholder="Tulis ringkasan obrolan: apa yang bikin mereka ragu, kata-kata apa yang sering mereka pakai, dan bagian mana yang paling mereka butuhkan."></textarea>
+        </div>
+      </div>
+
+      <div class="verdict-box">
+        <span id="radarBadge" class="verdict-badge">KEPUTUSAN: LANJUTKAN PEMBUATAN PRODUK</span>
+        <p id="radarReason" style="font-size:13.5px; margin-bottom:6px;"></p>
+        <p style="font-size:12px; color:var(--ink-sub);">
+          Catatan: Penilaian ini cuma pegangan bantu ambil keputusan, bukan jaminan mutlak produk pasti laku.
+        </p>
+      </div>
+
+      <div class="two-col">
+        <button class="btn btn-forest" onclick="saveRadarAndGo(3)">Simpan Bukti & Lanjut ke Cetak Biru →</button>
+        <button class="btn btn-soft" onclick="copyRadar()">📋 Salin Ringkasan Bukti</button>
+      </div>
+    </section>
+
+    <!-- MEJA 3: CETAK BIRU PRODUK + FORMAT SELECTOR -->
+    <section id="panel-3" class="panel hidden">
+      <h2 class="panel-title">Meja 3: Cetak Biru Produk</h2>
+      <p class="panel-desc">
+        Di sini kita merancang produk dengan jelas: siapa pembelinya, masalahnya apa, bentuk produknya apa, berapa harganya, dan bagaimana menawarkannya.
+      </p>
+
+      <div class="format-hint">
+        <strong>Panduan Pilih Bentuk Produk:</strong> Butuh penjelasan runtut → <strong>Ebook</strong> • Butuh langkah centang harian → <strong>Checklist</strong> • Butuh catat angka/kas → <strong>Spreadsheet</strong> • Butuh hitung cepat → <strong>Kalkulator</strong> • Butuh interaksi simpel → <strong>Aplikasi Sederhana</strong>.
+      </div>
+
+      <div class="form-grid">
+        <div>
+          <label class="lbl" for="bpBuyer">1. Target Pembeli (Spesifik)</label>
           <input id="bpBuyer" type="text" class="inp" />
         </div>
 
         <div>
-          <label class="lbl" for="bpPrice">Target Harga Jual</label>
-          <input id="bpPrice" type="text" class="inp" />
+          <label class="lbl" for="bpFormat">4. Bentuk Produk (Product Format Selector)</label>
+          <select id="bpFormat" class="sel" onchange="onFormatChange()">
+            <option value="Ebook">Ebook (penjelasan & cerita langkah)</option>
+            <option value="Checklist">Checklist (panduan centang bertahap)</option>
+            <option value="Spreadsheet">Spreadsheet (pencatatan & rekap rapi)</option>
+            <option value="Kalkulator">Kalkulator (hitung cepat & simulasi)</option>
+            <option value="Aplikasi Sederhana">Aplikasi Sederhana (alat interaktif ringan)</option>
+          </select>
         </div>
 
         <div class="full-span">
-          <label class="lbl" for="bpOutline">Struktur Isi Produk (Bagian Praktis)</label>
+          <label class="lbl" for="bpProblem">2. Masalah Utama (1 Masalah Saja)</label>
+          <input id="bpProblem" type="text" class="inp" />
+        </div>
+
+        <div class="full-span">
+          <label class="lbl" for="bpSolution">3. Solusi (Bagaimana Produk Ini Membantu)</label>
+          <textarea id="bpSolution" class="ta"></textarea>
+        </div>
+
+        <div class="full-span">
+          <label class="lbl" for="bpOutline">5. Struktur Produk (Isi & Bagian Utama)</label>
           <textarea id="bpOutline" class="ta"></textarea>
         </div>
 
+        <div>
+          <label class="lbl" for="bpPrice">6. Perkiraan Harga Jual</label>
+          <input id="bpPrice" type="text" class="inp" />
+        </div>
+
+        <div>
+          <label class="lbl" for="bpPriceReason">Alasan Menetapkan Harga Ini</label>
+          <input id="bpPriceReason" type="text" class="inp" placeholder="Contoh: Ramah kantong pemula & sepadan dengan waktu/manfaatnya" />
+        </div>
+
         <div class="full-span">
-          <label class="lbl" for="bpOffer">Kalimat Penawaran Jujur (Siap Pakai di Bio / Caption / WA)</label>
+          <label class="lbl" for="bpOffer">7. Penawaran (Judul, Manfaat, Deskripsi & Ajakan)</label>
           <textarea id="bpOffer" class="ta"></textarea>
         </div>
       </div>
 
       <div class="two-col">
         <button class="btn btn-forest" onclick="copyBlueprint()">📋 Salin Cetak Biru Lengkap</button>
-        <button class="btn btn-soft" onclick="switchTab(3)">Lanjut ke 4 E-Book Relate →</button>
+        <button class="btn btn-soft" onclick="switchTab(4)">Lanjut ke Rakit Produk →</button>
+      </div>
+    </section>
+
+    <!-- MEJA 4: PRODUCT BUILDER -->
+    <section id="panel-4" class="panel hidden">
+      <h2 class="panel-title">Meja 4: Rakit Produk (Product Builder)</h2>
+      <p class="panel-desc">
+        Satu masalah, satu solusi, satu produk yang bisa langsung dipakai. Hasil rakitan menyesuaikan bentuk produk yang kamu pilih.
+      </p>
+
+      <div class="form-grid">
+        <div>
+          <label class="lbl" for="bldType">Bentuk Produk yang Dirakit</label>
+          <select id="bldType" class="sel" onchange="renderBuilder()">
+            <option value="Ebook">Kerangka Ebook</option>
+            <option value="Checklist">Penyusun Checklist</option>
+            <option value="Spreadsheet">Template Spreadsheet</option>
+            <option value="Kalkulator">Rancangan Kalkulator Sederhana</option>
+            <option value="Aplikasi Sederhana">Rancangan Aplikasi Sederhana</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="lbl" for="bldName">Nama Produk</label>
+          <input id="bldName" type="text" class="inp" oninput="renderBuilder()" />
+        </div>
+
+        <div class="full-span">
+          <label class="lbl" for="bldGuide">Panduan Singkat Cara Pakai Produk untuk Pembeli</label>
+          <textarea id="bldGuide" class="ta" oninput="renderBuilder()" placeholder="Tulis cara pakai paling gampang: buka file/halaman, isi bagian penting, lalu terapkan hari ini juga."></textarea>
+        </div>
+      </div>
+
+      <div id="builderOutput" class="prompt-item"></div>
+
+      <div class="manual-box">
+        <h4>✅ Cek Kualitas Produk Sebelum Dibagikan / Dijual</h4>
+        <div id="qaChecklist" class="task-list" style="margin-top:8px;">
+          <label class="task-item"><input type="checkbox" class="qa-cb" onchange="saveAll()" /><span>Fokus pada 1 masalah utama yang jelas</span></label>
+          <label class="task-item"><input type="checkbox" class="qa-cb" onchange="saveAll()" /><span>Bahasa gampang dibaca di layar HP</span></label>
+          <label class="task-item"><input type="checkbox" class="qa-cb" onchange="saveAll()" /><span>Sudah ada cara pakai langkah demi langkah</span></label>
+          <label class="task-item"><input type="checkbox" class="qa-cb" onchange="saveAll()" /><span>Sudah dicoba sendiri dari awal sampai akhir</span></label>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <button class="btn btn-forest" onclick="copyBuilderOutput()">📋 Salin Hasil Rakit Produk</button>
+        <button class="btn btn-soft" onclick="switchTab(5)">Lanjut ke Jualan & Konten →</button>
+      </div>
+    </section>
+
+    <!-- MEJA 5: MARKETING WORKSHOP -->
+    <section id="panel-5" class="panel hidden">
+      <h2 class="panel-title">Meja 5: Jualan & Konten (Marketing Workshop)</h2>
+      <p class="panel-desc">
+        Bantu mengenalkan dan menawarkan produk dengan bahasa yang wajar. Semua draf otomatis memakai target pembeli dan masalah yang sudah kamu isi.
+      </p>
+
+      <div class="form-grid">
+        <div>
+          <label class="lbl" for="mktStage">Jenis Konten</label>
+          <select id="mktStage" class="sel" onchange="renderMarketing()">
+            <option value="TOFU">TOFU — Menarik perhatian orang baru</option>
+            <option value="MOFU">MOFU — Membangun percaya & tunjukkan manfaat</option>
+            <option value="BOFU">BOFU — Mengajak ambil keputusan / beli</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="lbl" for="mktChannel">Saluran Utama</label>
+          <select id="mktChannel" class="sel" onchange="renderMarketing()">
+            <option value="FB, IG & TikTok">FB, IG & TikTok</option>
+            <option value="WhatsApp & DM">WhatsApp & DM</option>
+            <option value="Halaman Jualan (Lynk.id)">Halaman Jualan (Lynk.id)</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="marketingList"></div>
+
+      <div class="two-col">
+        <button class="btn btn-forest" onclick="saveToDashboard()">💾 Simpan Produk ke Dashboard</button>
+        <button class="btn btn-soft" onclick="switchTab(6)">Lanjut ke Dashboard & E-Book →</button>
+      </div>
+    </section>
+
+    <!-- MEJA 6: DASHBOARD ASET HIDUP, BACKUP & 4 E-BOOK -->
+    <section id="panel-6" class="panel hidden">
+      <h2 class="panel-title">Meja 6: Dashboard Aset Hidup & Catatan Produk</h2>
+      <p class="panel-desc">
+        Pantau produk yang sudah kamu rancang, catat penjualan dan masukan pembeli, serta simpan cadangan data (JSON / CSV) agar aman saat ganti HP atau bersihkan browser.
+      </p>
+
+      <div class="form-grid">
+        <div>
+          <label class="lbl" for="dashTitle">Nama Produk</label>
+          <input id="dashTitle" type="text" class="inp" placeholder="Nama produk" />
+        </div>
+
+        <div>
+          <label class="lbl" for="dashVersion">Versi Produk</label>
+          <input id="dashVersion" type="text" class="inp" value="v1.0" />
+        </div>
+
+        <div>
+          <label class="lbl" for="dashStatus">Status Produk</label>
+          <select id="dashStatus" class="sel">
+            <option value="Ide">Ide</option>
+            <option value="Belum dibuat">Belum dibuat</option>
+            <option value="Dalam produksi">Dalam produksi</option>
+            <option value="Dikerjakan">Dikerjakan</option>
+            <option value="Dalam validasi">Dalam validasi</option>
+            <option value="Diuji pasar">Diuji pasar</option>
+            <option value="Sudah dijual">Sudah dijual</option>
+            <option value="Aktif">Aktif</option>
+            <option value="Perlu diperbarui">Perlu diperbarui</option>
+            <option value="Evaluasi">Evaluasi</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="lbl" for="dashPrice">Harga Jual</label>
+          <input id="dashPrice" type="text" class="inp" placeholder="Contoh: Rp49.000" />
+        </div>
+
+        <div>
+          <label class="lbl" for="dashSales">Jumlah Penjualan</label>
+          <input id="dashSales" type="number" min="0" class="inp" value="0" />
+        </div>
+
+        <div>
+          <label class="lbl" for="dashBuyer">Target Pembeli</label>
+          <input id="dashBuyer" type="text" class="inp" />
+        </div>
+
+        <div class="full-span">
+          <label class="lbl" for="dashFeedback">Masukan Pembeli</label>
+          <input id="dashFeedback" type="text" class="inp" placeholder="Contoh: Enak dibaca di HP dan langsung bisa dipakai" />
+        </div>
+
+        <div class="full-span">
+          <label class="lbl" for="dashRevision">Catatan Perubahan / Revisi</label>
+          <input id="dashRevision" type="text" class="inp" placeholder="Contoh: Rapikan contoh langkah di bagian awal" />
+        </div>
+      </div>
+
+      <button class="btn btn-forest" onclick="addOrUpdateDashboardItem()">+ Catat ke Daftar Aset Hidup</button>
+
+      <div id="dashboardList" class="dash-list"></div>
+
+      <div class="two-col" style="margin-top:16px;">
+        <button class="btn btn-soft" onclick="exportJSON()">⬇️ Unduh Backup JSON</button>
+        <button class="btn btn-soft" onclick="exportCSV()">⬇️ Unduh Tabel CSV</button>
+      </div>
+
+      <div style="margin-top:10px;">
+        <label class="btn btn-outline" style="background:var(--surface-warm); border:1px solid var(--line-subtle); color:var(--forest-deep);">
+          ⬆️ Pulihkan Data dari File JSON
+          <input type="file" id="importFileInput" accept=".json,application/json" style="display:none;" onchange="importJSON(event)" />
+        </label>
       </div>
 
       <hr style="border:none; border-top:1px solid var(--line-subtle); margin:22px 0;" />
 
-      <h3 class="panel-title" style="font-size:16px;">Prompt Khusus Pengasah Produk</h3>
+      <h3 class="panel-title" style="font-size:16px;">4 E-Book Pendamping di Lynk.id</h3>
       <p class="panel-desc">
-        Otomatis tersambung dengan judul dan isi produkmu. Tempelkan ke AI untuk mempercepat penulisan dan penyempurnaan.
-      </p>
-      <div id="promptsList"></div>
-    </section>
-
-    <section id="panel-3" class="panel hidden">
-      <h2 class="panel-title">Meja 3: 4 E-Book Paling Relate untuk Dipelajari & Dikaitkan</h2>
-      <p class="panel-desc">
-        Keempat e-book ini paling dekat dengan perjalanan merakit aset dari pengalaman, eksekusi lewat HP, menggali masalah, dan membaca peluang.
+        Baca dan kaitkan sesuai kebutuhanmu saat merakit dan menawarkan produk.
       </p>
 
       <div class="catalog-grid">
@@ -653,7 +1120,7 @@
           <div>
             <span class="slot-code">01 • PENGALAMAN & MASA DEPAN</span>
             <h4>Merakit Perahu Sendiri</h4>
-            <p>Langkah bertahap menyiapkan masa depan dari pengalaman hidup dan kerja nyata tanpa bergantung pada satu kondisi saja.</p>
+            <p>Langkah bertahap menyiapkan masa depan dari pengalaman hidup dan kerja nyata.</p>
           </div>
           <a href="http://lynk.id/dongkrakdigital/qx3j8vp1rpxq" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
             Buka Merakit Perahu Sendiri →
@@ -664,7 +1131,7 @@
           <div>
             <span class="slot-code">02 • EKSEKUSI PRAKTIS DI HP</span>
             <h4>Makin Cuan Modal HP Kentang</h4>
-            <p>Mulai bergerak dan merakit aset secara praktis memakai perangkat HP yang ada tanpa menunggu alat mahal.</p>
+            <p>Mulai bergerak dan merakit secara praktis memakai HP yang ada tanpa menunggu alat mahal.</p>
           </div>
           <a href="http://lynk.id/dongkrakdigital/og244dro5w3v" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
             Buka Makin Cuan Modal HP Kentang →
@@ -675,7 +1142,7 @@
           <div>
             <span class="slot-code">03 • RISET & KEPEKAAN PELUANG</span>
             <h4>Makin Kepo Makin Cuan</h4>
-            <p>Melatih kebiasaan mengamati pola, pertanyaan, dan kebutuhan sekitar menjadi bahan baku konten maupun produk.</p>
+            <p>Melatih kebiasaan mengamati pertanyaan, kebiasaan, dan kebutuhan sekitar.</p>
           </div>
           <a href="http://lynk.id/dongkrakdigital/kk1p7xe80m8v" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
             Buka Makin Kepo Makin Cuan →
@@ -686,7 +1153,7 @@
           <div>
             <span class="slot-code">04 • AKAR MASALAH NYATA</span>
             <h4>Cintai Masalahmu, Bukan Solusinya</h4>
-            <p>Memahami masalah yang benar-benar dialami orang agar produk yang dirakit tepat sasaran dan tidak sekadar ikut-ikutan.</p>
+            <p>Memahami masalah yang benar-benar dialami orang sebelum membuat solusi.</p>
           </div>
           <a href="http://lynk.id/dongkrakdigital/wglmj18jlnvz" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
             Buka Cintai Masalahmu, Bukan Solusinya →
@@ -695,39 +1162,99 @@
       </div>
 
       <div class="manual-box">
-        <h4>📘 Panduan Penggunaan Singkat</h4>
+        <h4>📘 Cara Pakai Singkat</h4>
         <ol>
-          <li><strong>Buka di browser HP atau laptop:</strong> File ini berjalan langsung tanpa perlu instalasi aplikasi tambahan.</li>
-          <li><strong>Rakit dari cerita nyata:</strong> Di <em>Meja 1</em>, tulis pengalaman atau masalah harianmu, pilih 1 dari 3 sudut produk, lalu olah di <em>Meja 2</em>.</li>
-          <li><strong>Kaitkan e-book yang paling nyambung:</strong> Di <em>Meja 3</em>, pilih e-book yang paling sesuai dengan topik atau tahap pembaca yang sedang kamu tuju.</li>
-          <li><strong>Tersimpan otomatis:</strong> Draf di browser tersimpan otomatis di perangkat ini.</li>
+          <li><strong>Isi pelan-pelan:</strong> Mulai dari <em>Meja 1</em>, lalu cek bukti di <em>Meja 2</em> sebelum bikin produk.</li>
+          <li><strong>Pilih bentuk yang pas:</strong> Tentukan apakah pembelinya butuh ebook, ceklis, tabel, atau kalkulator di <em>Meja 3</em> & <em>Meja 4</em>.</li>
+          <li><strong>Tawarkan & catat:</strong> Siapkan kalimat jualan di <em>Meja 5</em>, lalu catat perkembangan dan backup datanya di <em>Meja 6</em>.</li>
         </ol>
+      </div>
+    </section>
+
+    <!-- ROADMAP BERTAHAP (10 LANGKAH) -->
+    <section class="roadmap-card">
+      <div class="roadmap-top">
+        <span>Urutan Kerja Bertahap (Jangan Diborong Sekaligus)</span>
+        <span id="roadmapSummaryText">0 dari 10 pekerjaan selesai (0%)</span>
+      </div>
+      <div class="prog-track">
+        <div id="roadmapBar" class="prog-bar"></div>
+      </div>
+      <div id="roadmapTasks" class="task-list"></div>
+      <div style="margin-top:12px;">
+        <button type="button" class="btn btn-soft btn-sm" onclick="resetRoadmapChecklist()">Reset Centang Urutan Kerja</button>
       </div>
     </section>
   </div>
 
   <footer>
-    <p>Hak cipta &copy; 2026 <strong>@dongkrakdigital</strong> • Mengubah pengalaman nyata menjadi aset bernilai.</p>
+    <p>Hak cipta &copy; 2026 <strong>@dongkrakdigital</strong> • Studio Aset Hidup v2.0 — Pastiin dulu masalahnya nyata, baru rakit produknya.</p>
   </footer>
 
   <div id="toast" class="toast">Tersalin ke clipboard!</div>
 
   <script>
-    const STATE_KEY = "dongkrakdigital_studio_aset_relate_v2";
+    const STORAGE_KEY = "dongkrakdigital_studio_aset_v2";
+
+    const ROADMAP_ITEMS = [
+      "Tahap 1: Rapikan catatan Ekstraksi Aset Hidup",
+      "Tahap 1: Lengkapi Cetak Biru & bentuk produk",
+      "Tahap 1: Catat bukti & obrolan di Radar Validasi",
+      "Tahap 2: Rakit draf di Product Builder sesuai bentuk",
+      "Tahap 2: Cek kualitas produk sebelum rilis",
+      "Tahap 3: Susun draf jualan di Marketing Workshop",
+      "Tahap 3: Siapkan materi promosi TOFU, MOFU & BOFU",
+      "Tahap 4: Catat produk & progres di Dashboard",
+      "Tahap 4: Unduh backup JSON/CSV untuk jaga-jaga",
+      "Tahap 4: Evaluasi & perbarui produk secara berkala"
+    ];
 
     let state = {
-      story: "Pengalaman mengatur ritme kerja harian, menekan pengeluaran yang bocor, dan menyusun langkah kecil bertahap dari pengalaman nyata di lapangan.",
-      buyer: "Pekerja lapangan, pengemudi ojol, pengguna HP harian, atau pemula yang ingin mulai dari pengalaman sendiri",
+      activeTab: 1,
+      expWork: "Pernah bekerja di lapangan, mencatat pengeluaran, dan membantu teman merapikan urusan harian.",
+      expLife: "Sering merasa capek duluan dan bingung mulai dari mana saat ingin nambah pemasukan tanpa modal besar.",
+      expSkill: "Menyusun langkah sederhana dari hal yang sulit menjadi gampang diikuti di HP.",
+      expFail: "Dulu sering gonta-ganti ide dan bikin banyak hal setengah jalan karena tidak cek kebutuhan dulu.",
+      expOthers: "Orang sekitar sering tanya cara mulai dari nol pakai HP seadanya dan cara atur urutan kerja.",
+      expIdea: "Panduan & lembar kerja praktis untuk menyusun 1 produk kecil dari pengalaman sendiri.",
+      buyer: "Pekerja lapangan, ojol, karyawan, atau pemula yang pakai HP harian",
       minutes: "35",
+      critMastery: true,
+      critOthersHave: true,
+      critCanHelp: true,
+      critDigitalFit: true,
       selectedAngleIndex: 0,
       angles: [],
+      validation: {
+        complaint: "Pengin punya penghasilan tambahan dari HP, tapi bingung mulai dari mana dan takut nggak laku.",
+        proof: "Sering muncul pertanyaan soal cara mulai dari HP seadanya dan cara menyusun langkah yang nggak bikin pusing.",
+        freq: "lumayan",
+        currentSol: "Baca tips acak di medsos, catat di catatan HP, atau menunda.",
+        interest: "cukup",
+        willingPay: "sinyal",
+        notes: "Banyak yang merasa terbantu kalau langkahnya dipecah kecil dan bahasanya jujur."
+      },
       blueprint: {
-        title: "",
-        buyer: "",
-        price: "",
-        outline: "",
-        offer: ""
-      }
+        buyer: "Pekerja lapangan, ojol, karyawan, atau pemula yang pakai HP harian",
+        format: "Ebook",
+        problem: "Bingung mengubah pengalaman sehari-hari menjadi produk digital pertama yang jelas dan gampang dibuat.",
+        solution: "Memberi panduan runtut dari mencari masalah, memilih bentuk produk, sampai menyusun draf awal.",
+        outline: "1. Kenapa mulai dari pengalaman sendiri\n2. Cara cek masalah yang beneran ada\n3. Memilih bentuk produk yang pas\n4. Langkah menyusun draf sampai siap ditawarkan",
+        price: "Rp49.000",
+        priceReason: "Masuk akal untuk pemula, sepadan dengan panduan praktis yang langsung bisa dipakai.",
+        offer: "Panduan praktis mengubah pengalaman harian jadi produk digital pertama—jelas, ringan dibaca di HP, dan tanpa bahasa muluk."
+      },
+      builder: {
+        type: "Ebook",
+        name: "Panduan Rakit Produk Pertama dari Pengalaman Harian",
+        guide: "Baca 1 bagian per hari, isi latihan singkatnya, lalu pakai drafnya untuk menyusun produk pertamamu."
+      },
+      marketing: {
+        stage: "TOFU",
+        channel: "FB, IG & TikTok"
+      },
+      dashboard: [],
+      roadmapDone: new Array(10).fill(false)
     };
 
     function showToast(msg) {
@@ -744,265 +1271,666 @@
     }
 
     function switchTab(num) {
-      [1, 2, 3].forEach((n) => {
+      state.activeTab = num;
+      [1, 2, 3, 4, 5, 6].forEach((n) => {
         document.getElementById(`tab-${n}`).classList.toggle("active", n === num);
         document.getElementById(`panel-${n}`).classList.toggle("hidden", n !== num);
       });
-      if (num === 2) {
-        renderPrompts();
+      if (num === 4) renderBuilder();
+      if (num === 5) renderMarketing();
+      if (num === 6) {
+        syncDashboardFormDefaults();
+        renderDashboard();
       }
+      saveAll();
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
     function applyPreset(type) {
       if (type === "perahu") {
-        state.story = "Pengalaman membangun pegangan langkah demi langkah dari perjalanan kerja dan kehidupan sehari-hari agar tidak bergantung pada satu kondisi saja.";
-        state.buyer = "Pekerja, mantan karyawan, kepala keluarga, atau siapa saja yang ingin menyiapkan langkah masa depan dari pengalaman";
+        state.expWork = "Pengalaman bekerja dan mengatur ritme harian agar punya pegangan langkah demi langkah.";
+        state.expLife = "Pernah khawatir bergantung pada satu sumber saja dan ingin menyiapkan masa depan bertahap.";
+        state.expSkill = "Membagi perjalanan panjang menjadi langkah kecil yang realistis.";
+        state.expFail = "Pernah terburu-buru ingin langsung besar tanpa merapikan dasar dulu.";
+        state.expOthers = "Teman dan kenalan sering curhat soal cara menata langkah kerja dan masa depan.";
+        state.expIdea = "Panduan langkah bertahap merakit pegangan dari pengalaman hidup dan kerja.";
+        state.buyer = "Pekerja, mantan karyawan, kepala keluarga, atau siapa saja yang mau siap-siap bertahap";
         state.minutes = "35";
       } else if (type === "hp") {
-        state.story = "Pengalaman merapikan catatan, ide, dan langkah kerja harian langsung dari HP seadanya tanpa menunggu alat mahal atau waktu luang panjang.";
-        state.buyer = "Pemula, pekerja lapangan/ojol, atau siapa saja yang mengandalkan HP untuk mulai bergerak";
+        state.expWork = "Mengerjakan catatan, ide, dan draf langsung dari HP tanpa alat mahal.";
+        state.expLife = "Sering kehabisan waktu atau alat lengkap, tapi tetap ingin bergerak pelan-pelan.";
+        state.expSkill = "Memakai fitur HP sehari-hari untuk menulis, mencatat, dan merapikan ide.";
+        state.expFail = "Dulu sering menunda karena merasa HP dan alat belum canggih.";
+        state.expOthers = "Banyak pemula bilang 'HP saya kentang' dan merasa kalah mulai.";
+        state.expIdea = "Panduan praktis mulai bergerak dan merakit aset memakai HP yang ada.";
+        state.buyer = "Pemula, pekerja lapangan, ojol, atau siapa saja yang mengandalkan HP";
         state.minutes = "20";
       } else {
-        state.story = "Pengalaman mengamati keluhan, pertanyaan berulang, dan masalah nyata di sekitar lalu menyusunnya menjadi panduan langkah praktis yang mudah dipahami.";
-        state.buyer = "Kreator, pemula produk digital, atau orang yang ingin memetakan masalah nyata sebelum membuat solusi";
+        state.expWork = "Memperhatikan pertanyaan berulang, keluhan, dan kebiasaan orang di sekitar.";
+        state.expLife = "Sering melihat orang bikin solusi padahal belum paham masalah aslinya.";
+        state.expSkill = "Menggali akar masalah dan membaca pola kebutuhan orang lain.";
+        state.expFail = "Pernah bikin sesuatu yang disukai sendiri tapi belum tentu dicari orang.";
+        state.expOthers = "Banyak orang bingung memilih ide karena terlalu sibuk cari jalan pintas.";
+        state.expIdea = "Panduan menggali masalah nyata dan mengamati peluang dari rasa ingin tahu.";
+        state.buyer = "Kreator pemula, penjual pemula, atau siapa saja yang mau riset masalah dulu";
         state.minutes = "60";
       }
-      syncInputsFromState();
+      syncPanel1Inputs();
       generateAngles();
     }
 
-    function syncInputsFromState() {
-      document.getElementById("expStory").value = state.story;
+    function syncPanel1Inputs() {
+      document.getElementById("expWork").value = state.expWork;
+      document.getElementById("expLife").value = state.expLife;
+      document.getElementById("expSkill").value = state.expSkill;
+      document.getElementById("expFail").value = state.expFail;
+      document.getElementById("expOthers").value = state.expOthers;
+      document.getElementById("expIdea").value = state.expIdea;
       document.getElementById("targetGroup").value = state.buyer;
       document.getElementById("workMinutes").value = state.minutes;
+      document.getElementById("critMastery").checked = state.critMastery;
+      document.getElementById("critOthersHave").checked = state.critOthersHave;
+      document.getElementById("critCanHelp").checked = state.critCanHelp;
+      document.getElementById("critDigitalFit").checked = state.critDigitalFit;
+    }
+
+    function readPanel1Inputs() {
+      state.expWork = document.getElementById("expWork").value.trim() || state.expWork;
+      state.expLife = document.getElementById("expLife").value.trim() || state.expLife;
+      state.expSkill = document.getElementById("expSkill").value.trim() || state.expSkill;
+      state.expFail = document.getElementById("expFail").value.trim() || state.expFail;
+      state.expOthers = document.getElementById("expOthers").value.trim() || state.expOthers;
+      state.expIdea = document.getElementById("expIdea").value.trim() || state.expIdea;
+      state.buyer = document.getElementById("targetGroup").value.trim() || state.buyer;
+      state.minutes = document.getElementById("workMinutes").value;
+      state.critMastery = document.getElementById("critMastery").checked;
+      state.critOthersHave = document.getElementById("critOthersHave").checked;
+      state.critCanHelp = document.getElementById("critCanHelp").checked;
+      state.critDigitalFit = document.getElementById("critDigitalFit").checked;
     }
 
     function generateAngles() {
-      state.story = document.getElementById("expStory").value.trim() || state.story;
-      state.buyer = document.getElementById("targetGroup").value.trim() || state.buyer;
-      state.minutes = document.getElementById("workMinutes").value;
+      readPanel1Inputs();
 
       const mins = parseInt(state.minutes, 10) || 35;
       const estDays = mins <= 20 ? "7–10 Hari" : mins <= 35 ? "5–7 Hari" : "3–5 Hari";
       const estPrice = mins >= 60 ? "Rp49.000 – Rp99.000" : "Rp29.000 – Rp59.000";
+      const critCount = [state.critMastery, state.critOthersHave, state.critCanHelp, state.critDigitalFit].filter(Boolean).length;
 
       document.getElementById("valuationWrap").classList.remove("hidden");
       document.getElementById("estDaysVal").textContent = estDays;
       document.getElementById("estPriceVal").textContent = estPrice;
-      document.getElementById("estEdgeVal").textContent = "100% Pengalaman Nyata";
+      document.getElementById("estEdgeVal").textContent = `${critCount}/4 Kriteria Terpenuhi`;
 
-      const shortStory = state.story.length > 90 ? state.story.slice(0, 90) + "..." : state.story;
+      const shortSkill = state.expSkill.length > 65 ? state.expSkill.slice(0, 65) + "..." : state.expSkill;
+      const shortLife = state.expLife.length > 65 ? state.expLife.slice(0, 65) + "..." : state.expLife;
+      const shortOthers = state.expOthers.length > 65 ? state.expOthers.slice(0, 65) + "..." : state.expOthers;
 
       state.angles = [
         {
-          tag: "SUDUT 1 • PANDUAN SAKU PRAKTIS",
-          title: `Panduan Saku: Menata Langkah Nyata dari "${shortStory}"`,
-          desc: "Berisi alur cerita jujur, urutan langkah kerja, dan hal-hal yang perlu dihindari sejak awal.",
+          tag: "KANDIDAT 1 • DARI KEAHLIAN & PENGALAMAN",
+          title: `Panduan Praktis: ${shortSkill}`,
+          desc: "Mengubah keahlian yang sudah kamu pahami jadi panduan langkah demi langkah.",
+          reason: "Dipilih karena berakar pada hal yang kamu kuasai dan pelajaran dari kegagalan sebelumnya.",
+          format: "Ebook",
           price: "Rp29.000",
-          outline:
-            "1. Kondisi nyata & titik balik yang sering dialami\n" +
-            "2. Kesalahan umum yang bikin langkah sering berhenti\n" +
-            "3. Urutan langkah harian yang paling masuk akal dijalankan\n" +
-            "4. Checklist evaluasi minggu pertama"
+          problem: state.expLife,
+          solution: `Panduan praktis berbasis pengalaman nyata: ${state.expSkill}`,
+          outline: "1. Cerita & masalah yang sering terjadi\n2. Hal yang perlu dihindari agar tidak salah langkah\n3. Urutan tindakan harian yang gampang diikuti\n4. Catatan evaluasi awal"
         },
         {
-          tag: "SUDUT 2 • TEMPLATE & CHECKLIST SIAP ISI",
-          title: `Template & Checklist Harian untuk ${state.buyer}`,
-          desc: "Fokus pada lembar catatan atau pemantau sederhana agar pembeli tinggal mengisi dan mengeksekusi.",
+          tag: "KANDIDAT 2 • DARI MASALAH ORANG LAIN",
+          title: `Ceklis & Catatan Anti-Bingung: ${shortOthers}`,
+          desc: "Menjawab pertanyaan atau keluhan yang sering ditanyakan orang lain kepadamu.",
+          reason: "Dipilih karena orang lain sudah sering menanyakan atau mengalami masalah yang sama.",
+          format: "Checklist",
           price: "Rp39.000",
-          outline:
-            "1. Lembar cek kondisi & batas waktu/tenaga harian\n" +
-            "2. Tabel catatan langkah, pengeluaran/target & progres\n" +
-            "3. Panduan pengisian singkat per hari\n" +
-            "4. Contoh pengisian nyata sebagai acuan"
+          problem: state.expOthers,
+          solution: "Lembar ceklis dan langkah berurutan supaya pembeli tidak bingung mulai dari mana.",
+          outline: "1. Cek kondisi awal\n2. Centang langkah wajib per hari\n3. Batas aman agar tidak kewalahan\n4. Cek hasil akhir minggu pertama"
         },
         {
-          tag: "SUDUT 3 • PAKET EKSEKUSI CEPAT",
-          title: `Paket Ringkas: Strategi & Catatan Siap Pakai (${state.minutes} Menit/Hari)`,
-          desc: "Menggabungkan panduan ringkas + catatan siap pakai untuk eksekusi bertahap yang terukur.",
-          price: "Rp59.000",
-          outline:
-            "1. Peta jalan cepat tanpa teori bertele-tele\n" +
-            "2. Kumpulan poin praktik & contoh catatan siap pakai\n" +
-            "3. Cara menjaga ritme saat kondisi sedang padat\n" +
-            "4. Rencana langkah lanjutan setelah draf pertama selesai"
+          tag: "KANDIDAT 3 • DARI PENGALAMAN HIDUP",
+          title: `Catatan & Hitungan Harian: Mengatasi "${shortLife}"`,
+          desc: "Membantu pembeli mencatat dan menata situasi sehari-hari secara terukur.",
+          reason: "Dipilih karena berangkat dari situasi hidup nyata yang terasa dekat dengan pembaca.",
+          format: "Spreadsheet",
+          price: "Rp49.000",
+          problem: state.expLife,
+          solution: "Template pencatatan rapi agar situasi sehari-hari lebih terukur dan mudah dipantau.",
+          outline: "1. Kolom input catatan harian\n2. Rekap otomatis / ringkasan kondisi\n3. Catatan batas aman\n4. Panduan pengisian singkat"
         }
       ];
 
-      selectAngle(state.selectedAngleIndex || 0, false);
       renderAngles();
-      saveState();
+      saveAll();
     }
 
     function renderAngles() {
-      const container = document.getElementById("anglesContainer");
-      container.innerHTML = "";
+      const wrap = document.getElementById("anglesContainer");
+      wrap.innerHTML = "";
 
       state.angles.forEach((ang, idx) => {
+        const picked = state.selectedAngleIndex === idx;
         const card = document.createElement("div");
-        card.className = "angle-card" + (state.selectedAngleIndex === idx ? " picked" : "");
+        card.className = "angle-card" + (picked ? " picked" : "");
         card.innerHTML = `
           <div>
             <span class="angle-tag">${ang.tag}</span>
             <h4>${ang.title}</h4>
             <p>${ang.desc}</p>
+            <div class="reason-note" style="margin-top:8px;"><strong>Alasan dipilih:</strong> ${ang.reason}</div>
           </div>
-          <button type="button" class="btn ${state.selectedAngleIndex === idx ? "btn-forest" : "btn-soft"} btn-sm" style="width:100%;">
-            ${state.selectedAngleIndex === idx ? "✓ Dipilih ke Cetak Biru" : "Pakai Sudut Ini →"}
+          <button type="button" class="btn ${picked ? "btn-forest" : "btn-soft"} btn-sm" style="width:100%;">
+            ${picked ? "✓ Dipakai ke Cetak Biru" : "Pilih Kandidat Ini →"}
           </button>
         `;
-        card.querySelector("button").onclick = () => selectAngle(idx, true);
-        container.appendChild(card);
+        card.querySelector("button").onclick = () => pickCandidate(idx);
+        wrap.appendChild(card);
       });
     }
 
-    function selectAngle(idx, goToTab2) {
-      const chosen = state.angles[idx];
-      if (!chosen) return;
+    function pickCandidate(idx) {
+      const ang = state.angles[idx];
+      if (!ang) return;
       state.selectedAngleIndex = idx;
-
-      state.blueprint = {
-        title: chosen.title,
-        buyer: state.buyer,
-        price: chosen.price,
-        outline: chosen.outline,
-        offer:
-          `Aku menyusun pengalaman nyata (${state.story}) menjadi "${chosen.title}" khusus untuk ${state.buyer}. ` +
-          `Harga awalnya ${chosen.price}—dibuat supaya jelas, membumi, dan langsung bisa dipakai. Kalau kamu mau mulai langkah pertamamu hari ini, cek detailnya di sini.`
-      };
-
+      state.blueprint.buyer = state.buyer;
+      state.blueprint.format = ang.format;
+      state.blueprint.problem = ang.problem;
+      state.blueprint.solution = ang.solution;
+      state.blueprint.outline = ang.outline;
+      state.blueprint.price = ang.price;
+      state.blueprint.offer = `${ang.title} — dibuat untuk ${state.buyer} dengan harga awal ${ang.price}, supaya lebih mudah mulai tanpa bingung.`;
+      state.builder.type = ang.format;
+      state.builder.name = ang.title;
       syncBlueprintInputs();
       renderAngles();
-      saveState();
-      if (goToTab2) {
-        switchTab(2);
+      saveAll();
+      switchTab(3);
+    }
+
+    function syncRadarInputs() {
+      document.getElementById("valComplaint").value = state.validation.complaint;
+      document.getElementById("valProof").value = state.validation.proof;
+      document.getElementById("valFreq").value = state.validation.freq;
+      document.getElementById("valCurrentSol").value = state.validation.currentSol;
+      document.getElementById("valInterest").value = state.validation.interest;
+      document.getElementById("valWillingPay").value = state.validation.willingPay;
+      document.getElementById("valNotes").value = state.validation.notes;
+      evaluateRadar();
+    }
+
+    function readRadarInputs() {
+      state.validation = {
+        complaint: document.getElementById("valComplaint").value.trim(),
+        proof: document.getElementById("valProof").value.trim(),
+        freq: document.getElementById("valFreq").value,
+        currentSol: document.getElementById("valCurrentSol").value.trim(),
+        interest: document.getElementById("valInterest").value,
+        willingPay: document.getElementById("valWillingPay").value,
+        notes: document.getElementById("valNotes").value.trim()
+      };
+    }
+
+    function evaluateRadar() {
+      const freq = document.getElementById("valFreq").value;
+      const interest = document.getElementById("valInterest").value;
+      const pay = document.getElementById("valWillingPay").value;
+
+      let badge = "KEPUTUSAN: LANJUTKAN PEMBUATAN PRODUK";
+      let reason = "Bukti masalah cukup terlihat, ada ketertarikan, dan ada sinyal kesediaan membayar. Kamu bisa lanjut merakit versi sederhana dulu.";
+
+      if (freq === "jarang" && interest === "belum" && pay === "belum") {
+        badge = "KEPUTUSAN: HENTIKAN IDE SEMENTARA";
+        reason = "Bukti kebutuhan dan minat masih sangat tipis. Lebih baik simpan dulu idenya dan cari obrolan/pertanyaan yang lebih nyata.";
+      } else if (pay === "belum" && interest !== "belum") {
+        badge = "KEPUTUSAN: UJI KEMBALI";
+        reason = "Orang mulai tertarik, tapi tanda mau membayar belum kelihatan. Coba uji lagi lewat pertanyaan atau tawaran kecil sebelum bikin produk penuh.";
+      } else if (freq === "jarang" || interest === "belum") {
+        badge = "KEPUTUSAN: PERBAIKI KONSEP";
+        reason = "Masalah atau cara penyampaiannya perlu diperjelas lagi agar lebih pas dengan keluhan nyata calon pembeli.";
       }
+
+      document.getElementById("radarBadge").textContent = badge;
+      document.getElementById("radarReason").textContent = reason;
+    }
+
+    function saveRadarAndGo(nextTab) {
+      readRadarInputs();
+      if (state.validation.complaint) {
+        state.blueprint.problem = state.validation.complaint;
+        syncBlueprintInputs();
+      }
+      saveAll();
+      switchTab(nextTab);
+    }
+
+    function copyRadar() {
+      readRadarInputs();
+      const v = state.validation;
+      const text =
+        `RADAR VALIDASI PASAR (@dongkrakdigital)\n` +
+        `Keluhan: ${v.complaint}\n` +
+        `Bukti: ${v.proof}\n` +
+        `Frekuensi: ${v.freq}\n` +
+        `Cara lama: ${v.currentSol}\n` +
+        `Minat: ${v.interest}\n` +
+        `Kesediaan bayar: ${v.willingPay}\n` +
+        `Catatan obrolan: ${v.notes}`;
+      copyText(text, "Ringkasan bukti disalin!");
     }
 
     function syncBlueprintInputs() {
-      document.getElementById("bpTitle").value = state.blueprint.title;
       document.getElementById("bpBuyer").value = state.blueprint.buyer;
-      document.getElementById("bpPrice").value = state.blueprint.price;
+      document.getElementById("bpFormat").value = state.blueprint.format;
+      document.getElementById("bpProblem").value = state.blueprint.problem;
+      document.getElementById("bpSolution").value = state.blueprint.solution;
       document.getElementById("bpOutline").value = state.blueprint.outline;
+      document.getElementById("bpPrice").value = state.blueprint.price;
+      document.getElementById("bpPriceReason").value = state.blueprint.priceReason;
       document.getElementById("bpOffer").value = state.blueprint.offer;
     }
 
-    function bindBlueprintListeners() {
-      const map = [
-        ["bpTitle", "title"],
-        ["bpBuyer", "buyer"],
-        ["bpPrice", "price"],
-        ["bpOutline", "outline"],
-        ["bpOffer", "offer"]
-      ];
-      map.forEach(([id, key]) => {
-        document.getElementById(id).addEventListener("input", (e) => {
-          state.blueprint[key] = e.target.value;
-          saveState();
-          renderPrompts();
-        });
-      });
+    function readBlueprintInputs() {
+      state.blueprint = {
+        buyer: document.getElementById("bpBuyer").value.trim(),
+        format: document.getElementById("bpFormat").value,
+        problem: document.getElementById("bpProblem").value.trim(),
+        solution: document.getElementById("bpSolution").value.trim(),
+        outline: document.getElementById("bpOutline").value.trim(),
+        price: document.getElementById("bpPrice").value.trim(),
+        priceReason: document.getElementById("bpPriceReason").value.trim(),
+        offer: document.getElementById("bpOffer").value.trim()
+      };
     }
 
-    function buildPrompts() {
-      const bp = state.blueprint;
-      return [
-        {
-          name: "Prompt 1 — Pertajam Isi Produk Agar Praktis & Terarah",
-          text:
-            `Bantu saya mengembangkan produk digital berjudul "${bp.title}" untuk target: ${bp.buyer}.\n` +
-            `Pengalaman dasar saya: ${state.story}\n` +
-            `Kerangka saat ini:\n${bp.outline}\n` +
-            `Kembangkan setiap bagian menjadi poin tindakan nyata yang mudah diikuti, tanpa mengarang pengalaman yang tidak pernah saya alami.`
-        },
-        {
-          name: "Prompt 2 — Tulis Draf Bagian Pembuka dari Pengalaman Nyata",
-          text:
-            `Tuliskan draf bagian pembuka untuk produk "${bp.title}" berdasarkan pengalaman nyata berikut: "${state.story}".\n` +
-            `Gunakan nada bicara yang jujur, membumi, empatik, dan mudah dibaca di layar HP.`
-        },
-        {
-          name: "Prompt 3 — Susun Bonus Pelengkap yang Mudah Dibuat",
-          text:
-            `Untuk produk "${bp.title}" dengan rencana harga ${bp.price}, buatkan 2 bonus praktis kecil (seperti checklist atau lembar evaluasi) yang mudah saya buat sendiri agar pembeli mendapat nilai tambah nyata.`
-        },
-        {
-          name: "Prompt 4 — Buat 3 Variasi Kalimat Jualan (WA, Bio & Konten)",
-          text:
-            `Kembangkan kalimat penawaran berikut menjadi 3 versi (1 untuk pesan WA/DM, 1 untuk caption konten singkat, 1 untuk ringkasan halaman jualan):\n"${bp.offer}"\n` +
-            `Tetap jaga gaya bahasa yang wajar, tidak memaksa, dan tanpa janji berlebihan.`
-        }
-      ];
-    }
-
-    function renderPrompts() {
-      const wrap = document.getElementById("promptsList");
-      wrap.innerHTML = "";
-      const prompts = buildPrompts();
-
-      prompts.forEach((p, idx) => {
-        const box = document.createElement("div");
-        box.className = "prompt-item";
-        box.innerHTML = `
-          <div class="prompt-head">
-            <strong>${p.name}</strong>
-            <button type="button" class="btn btn-soft btn-sm">Salin Prompt</button>
-          </div>
-          <div class="prompt-code">${p.text}</div>
-        `;
-        box.querySelector("button").onclick = () => copyText(p.text, `Prompt ${idx + 1} disalin!`);
-        wrap.appendChild(box);
-      });
+    function onFormatChange() {
+      readBlueprintInputs();
+      state.builder.type = state.blueprint.format;
+      saveAll();
     }
 
     function copyBlueprint() {
-      const bp = state.blueprint;
-      const full =
-        `CETAK BIRU PRODUK DIGITAL (@dongkrakdigital)\n` +
-        `Judul: ${bp.title}\n` +
-        `Target Pembeli: ${bp.buyer}\n` +
-        `Target Harga: ${bp.price}\n\n` +
-        `STRUKTUR ISI PRODUK:\n${bp.outline}\n\n` +
-        `KALIMAT PENAWARAN:\n${bp.offer}`;
-      copyText(full, "Cetak biru produk berhasil disalin!");
+      readBlueprintInputs();
+      const b = state.blueprint;
+      const text =
+        `CETAK BIRU PRODUK (@dongkrakdigital)\n` +
+        `1. Target Pembeli: ${b.buyer}\n` +
+        `2. Masalah Utama: ${b.problem}\n` +
+        `3. Solusi: ${b.solution}\n` +
+        `4. Bentuk Produk: ${b.format}\n` +
+        `5. Struktur Produk:\n${b.outline}\n` +
+        `6. Harga: ${b.price} (${b.priceReason})\n` +
+        `7. Penawaran: ${b.offer}`;
+      copyText(text, "Cetak biru disalin!");
     }
 
-    function saveState() {
+    function renderBuilder() {
+      const type = document.getElementById("bldType").value;
+      const name = document.getElementById("bldName").value.trim() || state.blueprint.outline.split("\n")[0] || "Produk Aset Hidup";
+      const guide = document.getElementById("bldGuide").value.trim() || "Buka, baca pelan-pelan, dan terapkan 1 langkah kecil hari ini.";
+
+      state.builder.type = type;
+      state.builder.name = name;
+      state.builder.guide = guide;
+
+      let body = "";
+      if (type === "Ebook") {
+        body =
+          `BENTUK: KERANGKA EBOOK — ${name}\n` +
+          `• Bab 1: Masalah nyata yang sering bikin berhenti\n` +
+          `• Bab 2: Cara melihat situasi secara lebih tenang & jelas\n` +
+          `• Bab 3: Langkah praktis yang bisa langsung dilakukan\n` +
+          `• Bab 4: Contoh penerapan & catatan evaluasi\n` +
+          `• Panduan pakai: ${guide}`;
+      } else if (type === "Checklist") {
+        body =
+          `BENTUK: PENYUSUN CHECKLIST — ${name}\n` +
+          `• [ ] Cek 1: Siapkan waktu singkat & 1 fokus utama\n` +
+          `• [ ] Cek 2: Catat kondisi / bahan awal apa adanya\n` +
+          `• [ ] Cek 3: Kerjakan langkah inti hari ini\n` +
+          `• [ ] Cek 4: Beri tanda selesai & catat kendala kecil\n` +
+          `• Panduan pakai: ${guide}`;
+      } else if (type === "Spreadsheet") {
+        body =
+          `BENTUK: TEMPLATE SPREADSHEET — ${name}\n` +
+          `• Kolom 1: Tanggal & aktivitas / transaksi\n` +
+          `• Kolom 2: Kategori / jenis catatan\n` +
+          `• Kolom 3: Angka masuk / keluar / target\n` +
+          `• Kolom 4: Selisih / sisa / catatan singkat\n` +
+          `• Panduan pakai: ${guide}`;
+      } else if (type === "Kalkulator") {
+        body =
+          `BENTUK: RANCANGAN KALKULATOR SEDERHANA — ${name}\n` +
+          `• Input yang diisi: Angka modal / pemasukan / biaya / waktu per hari\n` +
+          `• Rumus utama: (Total hasil atau batas aman) dibagi (jumlah hari atau porsi)\n` +
+          `• Hasil perhitungan: Angka target harian / batas aman / perkiraan selisih\n` +
+          `• Skenario uji: Coba pakai angka kecil dulu, angka pas-pasan, lalu angka normal untuk cek apakah hasilnya masuk akal\n` +
+          `• Panduan pakai: ${guide}`;
+      } else {
+        body =
+          `BENTUK: RANCANGAN APLIKASI SEDERHANA — ${name}\n` +
+          `• Layar / bagian utama: Form input singkat + tombol proses + hasil ringkas\n` +
+          `• Alur interaksi: Pengguna isi data -> klik tombol -> lihat hasil & salin/simpan\n` +
+          `• Uji coba: Buka di HP dan laptop, pastikan tombol dan teks tidak berantakan\n` +
+          `• Panduan pakai: ${guide}`;
+      }
+
+      document.getElementById("builderOutput").innerHTML =
+        `<div class="prompt-head"><strong>Hasil Rakit Produk (${type})</strong><button type="button" class="btn btn-soft btn-sm" onclick="copyBuilderOutput()">Salin</button></div>` +
+        `<div class="prompt-code">${body}</div>`;
+      saveAll();
+    }
+
+    function copyBuilderOutput() {
+      const codeEl = document.querySelector("#builderOutput .prompt-code");
+      if (codeEl) copyText(codeEl.textContent, "Hasil rakit produk disalin!");
+    }
+
+    function renderMarketing() {
+      readBlueprintInputs();
+      const stage = document.getElementById("mktStage").value;
+      const channel = document.getElementById("mktChannel").value;
+      state.marketing.stage = stage;
+      state.marketing.channel = channel;
+
+      const buyer = state.blueprint.buyer || "calon pembeli";
+      const problem = state.blueprint.problem || "masalah sehari-hari";
+      const price = state.blueprint.price || "harga terjangkau";
+      const offer = state.blueprint.offer || "solusi praktis dari pengalaman nyata";
+
+      const items = [
+        {
+          title: `Posisi Produk & Pembuka (${stage} • ${channel})`,
+          text:
+            `Posisi produk: Solusi praktis untuk ${buyer} yang sedang menghadapi "${problem}".\n` +
+            `Kalimat pembuka (${stage}): ` +
+            (stage === "TOFU"
+              ? `Sering ngerasa mentok pas mau mulai karena mikir harus serba lengkap dulu?`
+              : stage === "MOFU"
+              ? `Begini cara merapikan "${problem}" pelan-pelan biar nggak bikin kepala penuh.`
+              : `Kalau "${problem}" memang lagi kamu hadapi sekarang, ini pegangan praktis yang bisa langsung dipakai.`)
+        },
+        {
+          title: `Teks Jualan & Rencana Konten (${channel})`,
+          text:
+            `Rencana konten: 1) Cerita masalah nyata -> 2) Cuplikan isi/cara pakai -> 3) Ajakan jelas.\n` +
+            `Teks jualan: ${offer} Perkiraan harga: ${price}. Cocok untuk ${buyer} yang mau langkah jelas tanpa ribet.`
+        }
+      ];
+
+      const list = document.getElementById("marketingList");
+      list.innerHTML = "";
+      items.forEach((it, i) => {
+        const div = document.createElement("div");
+        div.className = "prompt-item";
+        div.innerHTML =
+          `<div class="prompt-head"><strong>${it.title}</strong><button type="button" class="btn btn-soft btn-sm">Salin</button></div>` +
+          `<div class="prompt-code">${it.text}</div>`;
+        div.querySelector("button").onclick = () => copyText(it.text, `Materi ${i + 1} disalin!`);
+        list.appendChild(div);
+      });
+      saveAll();
+    }
+
+    function syncDashboardFormDefaults() {
+      if (!document.getElementById("dashTitle").value) {
+        document.getElementById("dashTitle").value = state.builder.name || "Produk Aset Hidup";
+      }
+      if (!document.getElementById("dashPrice").value) {
+        document.getElementById("dashPrice").value = state.blueprint.price || "Rp49.000";
+      }
+      if (!document.getElementById("dashBuyer").value) {
+        document.getElementById("dashBuyer").value = state.blueprint.buyer || "";
+      }
+    }
+
+    function addOrUpdateDashboardItem() {
+      const title = document.getElementById("dashTitle").value.trim() || "Produk Tanpa Judul";
+      const version = document.getElementById("dashVersion").value.trim() || "v1.0";
+      const status = document.getElementById("dashStatus").value;
+      const price = document.getElementById("dashPrice").value.trim() || "-";
+      const sales = parseInt(document.getElementById("dashSales").value, 10) || 0;
+      const buyer = document.getElementById("dashBuyer").value.trim() || "-";
+      const feedback = document.getElementById("dashFeedback").value.trim() || "-";
+      const revision = document.getElementById("dashRevision").value.trim() || "Catatan awal";
+
+      const existingIdx = state.dashboard.findIndex((x) => x.title.toLowerCase() === title.toLowerCase());
+      const nowStr = new Date().toLocaleDateString("id-ID");
+
+      if (existingIdx >= 0) {
+        const prev = state.dashboard[existingIdx];
+        const history = Array.isArray(prev.history) ? prev.history : [];
+        history.push(`${nowStr} (${version}, ${status}): ${revision}`);
+        state.dashboard[existingIdx] = {
+          title,
+          buyer,
+          createdAt: prev.createdAt || nowStr,
+          version,
+          status,
+          price,
+          sales,
+          feedback,
+          history
+        };
+        showToast("Catatan produk di Dashboard diperbarui!");
+      } else {
+        state.dashboard.unshift({
+          title,
+          buyer,
+          createdAt: nowStr,
+          version,
+          status,
+          price,
+          sales,
+          feedback,
+          history: [`${nowStr} (${version}, ${status}): ${revision}`]
+        });
+        showToast("Produk ditambahkan ke Dashboard!");
+      }
+
+      renderDashboard();
+      saveAll();
+    }
+
+    function deleteDashboardItem(index) {
+      state.dashboard.splice(index, 1);
+      renderDashboard();
+      saveAll();
+      showToast("Catatan produk dihapus.");
+    }
+
+    function renderDashboard() {
+      const list = document.getElementById("dashboardList");
+      list.innerHTML = "";
+
+      if (!state.dashboard || state.dashboard.length === 0) {
+        list.innerHTML = `<div class="prompt-item"><div class="prompt-code">Belum ada produk yang dicatat. Isi form di atas lalu klik "+ Catat ke Daftar Aset Hidup".</div></div>`;
+        return;
+      }
+
+      state.dashboard.forEach((item, idx) => {
+        const div = document.createElement("div");
+        div.className = "dash-item";
+        div.innerHTML = `
+          <div>
+            <span class="slot-code">${item.status} • ${item.version} • Dibuat ${item.createdAt}</span>
+            <h4>${item.title}</h4>
+            <p><strong>Target:</strong> ${item.buyer} • <strong>Harga:</strong> ${item.price} • <strong>Terjual:</strong> ${item.sales}</p>
+            <p><strong>Masukan pembeli:</strong> ${item.feedback}</p>
+            <p><strong>Riwayat revisi:</strong> ${(item.history || []).join(" | ")}</p>
+          </div>
+          <button type="button" class="btn btn-soft btn-sm" onclick="deleteDashboardItem(${idx})">Hapus</button>
+        `;
+        list.appendChild(div);
+      });
+    }
+
+    function exportJSON() {
+      readPanel1Inputs();
+      readRadarInputs();
+      readBlueprintInputs();
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "studio-aset-hidup-backup.json";
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast("Backup JSON diunduh!");
+    }
+
+    function exportCSV() {
+      const rows = [
+        ["Nama Produk", "Target Pembeli", "Tanggal Buat", "Versi", "Status", "Harga Jual", "Jumlah Penjualan", "Masukan Pembeli", "Riwayat Revisi"]
+      ];
+      (state.dashboard || []).forEach((d) => {
+        rows.push([
+          d.title,
+          d.buyer,
+          d.createdAt,
+          d.version,
+          d.status,
+          d.price,
+          d.sales,
+          d.feedback,
+          (d.history || []).join(" / ")
+        ]);
+      });
+      const csvContent = rows
+        .map((r) => r.map((cell) => `"${String(cell || "").replace(/"/g, '""')}"`).join(","))
+        .join("\n");
+      const blob = new Blob([csvContent], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "dashboard-aset-hidup.csv";
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast("File CSV diunduh!");
+    }
+
+    function importJSON(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        try {
+          const imported = JSON.parse(e.target.result);
+          if (imported && typeof imported === "object") {
+            state = {
+              ...state,
+              ...imported,
+              validation: { ...state.validation, ...(imported.validation || {}) },
+              blueprint: { ...state.blueprint, ...(imported.blueprint || {}) },
+              builder: { ...state.builder, ...(imported.builder || {}) },
+              marketing: { ...state.marketing, ...(imported.marketing || {}) }
+            };
+            saveAll();
+            hydrateAllUI();
+            showToast("Data berhasil dipulihkan!");
+          }
+        } catch (err) {
+          showToast("File JSON tidak valid.");
+        }
+      };
+      reader.readAsText(file);
+      event.target.value = "";
+    }
+
+    function renderRoadmap() {
+      const box = document.getElementById("roadmapTasks");
+      box.innerHTML = "";
+
+      ROADMAP_ITEMS.forEach((label, idx) => {
+        const checked = Boolean(state.roadmapDone[idx]);
+        const row = document.createElement("label");
+        row.className = "task-item";
+        row.innerHTML = `<input type="checkbox" ${checked ? "checked" : ""} /><span>${label}</span>`;
+        row.querySelector("input").addEventListener("change", (e) => {
+          state.roadmapDone[idx] = e.target.checked;
+          updateRoadmapProgress();
+          saveAll();
+        });
+        box.appendChild(row);
+      });
+
+      updateRoadmapProgress();
+    }
+
+    function updateRoadmapProgress() {
+      const total = ROADMAP_ITEMS.length;
+      const done = (state.roadmapDone || []).filter(Boolean).length;
+      const pct = Math.round((done / total) * 100);
+      document.getElementById("roadmapSummaryText").textContent = `${done} dari ${total} pekerjaan selesai (${pct}%)`;
+      document.getElementById("roadmapBar").style.width = `${pct}%`;
+    }
+
+    function resetRoadmapChecklist() {
+      state.roadmapDone = new Array(ROADMAP_ITEMS.length).fill(false);
+      renderRoadmap();
+      saveAll();
+      showToast("Centang urutan kerja direset.");
+    }
+
+    function saveAll() {
       try {
-        localStorage.setItem(STATE_KEY, JSON.stringify(state));
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
       } catch (e) {
         console.error(e);
       }
     }
 
-    function loadState() {
+    function loadAll() {
       try {
-        const raw = localStorage.getItem(STATE_KEY);
+        const raw = localStorage.getItem(STORAGE_KEY);
         if (raw) {
           const parsed = JSON.parse(raw);
-          state = { ...state, ...parsed, blueprint: { ...state.blueprint, ...(parsed.blueprint || {}) } };
+          state = {
+            ...state,
+            ...parsed,
+            validation: { ...state.validation, ...(parsed.validation || {}) },
+            blueprint: { ...state.blueprint, ...(parsed.blueprint || {}) },
+            builder: { ...state.builder, ...(parsed.builder || {}) },
+            marketing: { ...state.marketing, ...(parsed.marketing || {}) }
+          };
         }
       } catch (e) {
         console.error(e);
       }
     }
 
-    loadState();
-    syncInputsFromState();
-    bindBlueprintListeners();
-    if (!state.angles || state.angles.length === 0) {
-      generateAngles();
-    } else {
-      document.getElementById("valuationWrap").classList.remove("hidden");
-      const mins = parseInt(state.minutes, 10) || 35;
-      document.getElementById("estDaysVal").textContent = mins <= 20 ? "7–10 Hari" : mins <= 35 ? "5–7 Hari" : "3–5 Hari";
-      document.getElementById("estPriceVal").textContent = mins >= 60 ? "Rp49.000 – Rp99.000" : "Rp29.000 – Rp59.000";
-      document.getElementById("estEdgeVal").textContent = "100% Pengalaman Nyata";
-      renderAngles();
+    function hydrateAllUI() {
+      syncPanel1Inputs();
+      syncRadarInputs();
       syncBlueprintInputs();
+      document.getElementById("bldType").value = state.builder.type || state.blueprint.format || "Ebook";
+      document.getElementById("bldName").value = state.builder.name || "";
+      document.getElementById("bldGuide").value = state.builder.guide || "";
+      document.getElementById("mktStage").value = state.marketing.stage || "TOFU";
+      document.getElementById("mktChannel").value = state.marketing.channel || "FB, IG & TikTok";
+
+      if (!state.angles || state.angles.length === 0) {
+        generateAngles();
+      } else {
+        document.getElementById("valuationWrap").classList.remove("hidden");
+        const mins = parseInt(state.minutes, 10) || 35;
+        const critCount = [state.critMastery, state.critOthersHave, state.critCanHelp, state.critDigitalFit].filter(Boolean).length;
+        document.getElementById("estDaysVal").textContent = mins <= 20 ? "7–10 Hari" : mins <= 35 ? "5–7 Hari" : "3–5 Hari";
+        document.getElementById("estPriceVal").textContent = mins >= 60 ? "Rp49.000 – Rp99.000" : "Rp29.000 – Rp59.000";
+        document.getElementById("estEdgeVal").textContent = `${critCount}/4 Kriteria Terpenuhi`;
+        renderAngles();
+      }
+
+      renderBuilder();
+      renderMarketing();
+      renderDashboard();
+      renderRoadmap();
+      switchTab(state.activeTab || 1);
     }
-    renderPrompts();
+
+    loadAll();
+    hydrateAllUI();
   </script>
 </body>
 </html>
