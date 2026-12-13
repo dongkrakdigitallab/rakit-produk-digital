@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Workbench Aset Hidup — Ubah Pengalaman Kerja Dan Harianmu Jadi Produk Digital Siap Jual</title>
+  <title>Studio Aset Hidup — Ubah Pengalaman Nyata Jadi Produk Digital Bernilai Jual | @dongkrakdigital</title>
   <style>
     :root {
       --bg-canvas: #F4F1E8;
@@ -196,6 +196,17 @@
       font-weight: 800;
       color: var(--forest-deep);
       margin-bottom: 6px;
+    }
+
+    .mvp-explainer {
+      background: var(--sage-soft);
+      border: 1px solid var(--sage-border);
+      color: var(--forest-deep);
+      font-size: 12px;
+      line-height: 1.5;
+      border-radius: 10px;
+      padding: 8px 10px;
+      margin-bottom: 7px;
     }
 
     .inp, .sel, .ta {
@@ -655,7 +666,7 @@
         <img src="logo-aset.jpg" alt="Logo Dongkrak Digital" class="brand-logo" />
         <span class="edition-tag">WORKBENCH ASET HIDUP • DONGKRAK DIGITAL</span>
       </div>
-      <h1>Ubah Pengalaman Keja dan Harianmu Jadi Produk Digital Siap Jual</h1>
+      <h1>Ubah Pengalaman Nyata Jadi Produk Digital Bernilai Jual</h1>
       <p>
         Alurnya mencakup penggalian pengalaman nyata, validasi kebutuhan pasar, pembuatan produk sesuai format yang paling tepat, hingga pencatatan perkembangan dan penjualannya—dirancang agar mudah dijalankan siapa saja, termasuk dari HP.
       </p>
@@ -822,6 +833,9 @@
 
         <div>
           <label class="lbl" for="bpMvp">Rencana MVP (Versi Pertama Paling Praktis)</label>
+          <div class="mvp-explainer">
+            <strong>Apa itu MVP?</strong> Versi paling sederhana dan paling cepat jadi dari produkmu yang sudah cukup membantu masalah inti pembeli—supaya bisa cepat diuji dulu, lalu disempurnakan bertahap dari masukan nyata.
+          </div>
           <textarea id="bpMvp" class="ta" placeholder="Contoh: Rilis versi ringkas inti dulu yang bisa selesai dalam beberapa hari..."></textarea>
         </div>
 
@@ -997,13 +1011,13 @@
       </div>
 
       <div class="two-col" style="margin-top:16px;">
-        <button class="btn btn-soft" onclick="exportBackupJSON()">⬇️ Ekspor Backup</button>
-        <button class="btn btn-soft" onclick="exportJournalCSV()">⬇️ Ekspor Jurnal</button>
+        <button class="btn btn-soft" onclick="exportBackupJSON()">⬇️ Ekspor Backup JSON</button>
+        <button class="btn btn-soft" onclick="exportJournalCSV()">⬇️ Ekspor Jurnal CSV</button>
       </div>
 
       <div style="margin-top:10px;">
         <label class="btn btn-soft" style="background:var(--surface-warm);">
-          ⬆️ Impor / Pulihkan Backup
+          ⬆️ Impor / Pulihkan Backup JSON
           <input type="file" id="importJsonFile" accept=".json,application/json" style="display:none;" onchange="importBackupJSON(event)" />
         </label>
       </div>
